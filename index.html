@@ -1,0 +1,2672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GREY FX — YEAR REPLAY | A Year Full of Little Moments ♡</title>
+
+  <!-- Google Fonts with safe fallback stacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Reenie+Beanie&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN (gracefully falls back to custom CSS if offline/blocked) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+              hand: ['"Caveat"', 'cursive'],
+              script: ['"Reenie Beanie"', 'cursive'],
+              sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            },
+            colors: {
+              blush: 'var(--c-blush)',
+              cream: 'var(--c-cream)',
+              lavender: 'var(--c-lavender)',
+              peach: 'var(--c-peach)',
+              sage: 'var(--c-sage)',
+              warmwhite: 'var(--c-warmwhite)',
+              rosepink: 'var(--c-rosepink)',
+              warmbrown: 'var(--c-warmbrown)',
+            }
+          }
+        }
+      };
+    }
+  </script>
+
+  <style>
+    :root {
+      --c-blush: #F6C6D6;
+      --c-cream: #FFF1E5;
+      --c-lavender: #DCCBF6;
+      --c-peach: #F4B9A8;
+      --c-sage: #A8CFAF;
+      --c-warmwhite: #FFFAF5;
+      --c-rosepink: #D96B94;
+      --c-warmbrown: #5E433F;
+      --c-ink: #472F2B;
+      --desk-grad-1: #FFF1E5;
+      --desk-grad-2: #FBE4EC;
+      --desk-grad-3: #F4E9FB;
+    }
+
+    [data-theme="lavender"] {
+      --c-blush: #DCCBF6;
+      --c-cream: #F8F4FF;
+      --c-lavender: #C7B2F0;
+      --c-peach: #F6C6D6;
+      --c-sage: #B4D4C8;
+      --c-warmwhite: #FDFBFF;
+      --c-rosepink: #895ED4;
+      --c-warmbrown: #4E3E61;
+      --c-ink: #382B47;
+      --desk-grad-1: #F8F4FF;
+      --desk-grad-2: #ECE4FA;
+      --desk-grad-3: #FBE9F3;
+    }
+
+    [data-theme="sage"] {
+      --c-blush: #F4B9A8;
+      --c-cream: #F6F8F2;
+      --c-lavender: #DCE6D5;
+      --c-peach: #F2C6B6;
+      --c-sage: #9AC4A3;
+      --c-warmwhite: #FCFDF9;
+      --c-rosepink: #C46B5C;
+      --c-warmbrown: #425241;
+      --c-ink: #2E3B2D;
+      --desk-grad-1: #F6F8F2;
+      --desk-grad-2: #E6EFE3;
+      --desk-grad-3: #FAF0E8;
+    }
+
+    [data-theme="rosewater"] {
+      --c-blush: #F3B8C8;
+      --c-cream: #FDF5F2;
+      --c-lavender: #E8D0DF;
+      --c-peach: #EFA89E;
+      --c-sage: #B8C9B4;
+      --c-warmwhite: #FFFBF9;
+      --c-rosepink: #C9557A;
+      --c-warmbrown: #5E3B3E;
+      --c-ink: #422628;
+      --desk-grad-1: #FDF5F2;
+      --desk-grad-2: #F9E3E8;
+      --desk-grad-3: #F4E7EE;
+    }
+
+    [data-theme="honey"] {
+      --c-blush: #F7C7A3;
+      --c-cream: #FFF6E8;
+      --c-lavender: #FDE2C4;
+      --c-peach: #F3A678;
+      --c-sage: #C4D6A4;
+      --c-warmwhite: #FFFDF9;
+      --c-rosepink: #C86043;
+      --c-warmbrown: #5C3D25;
+      --c-ink: #422916;
+      --desk-grad-1: #FFF6E8;
+      --desk-grad-2: #FCE4C8;
+      --desk-grad-3: #FBEBD8;
+    }
+
+    [data-theme="velvet"] {
+      --c-blush: #E89BB5;
+      --c-cream: #FDF2F5;
+      --c-lavender: #DFC7F2;
+      --c-peach: #F2B59B;
+      --c-sage: #B7D1C2;
+      --c-warmwhite: #FFF9FB;
+      --c-rosepink: #B84770;
+      --c-warmbrown: #572B3C;
+      --c-ink: #3D1A27;
+      --desk-grad-1: #FDF2F5;
+      --desk-grad-2: #F7DCE5;
+      --desk-grad-3: #EFE2FA;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-color: var(--c-cream);
+      color: var(--c-ink);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      transition: background-color 0.5s ease, color 0.35s ease;
+    }
+
+    .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .font-hand { font-family: 'Caveat', cursive; }
+    .font-script { font-family: 'Reenie Beanie', cursive; }
+    .font-sans { font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif; }
+
+    /* Semantic Utility Fallbacks in case CDN Tailwind is delayed/blocked */
+    .bg-blush { background-color: var(--c-blush); }
+    .bg-cream { background-color: var(--c-cream); }
+    .bg-lavender { background-color: var(--c-lavender); }
+    .bg-peach { background-color: var(--c-peach); }
+    .bg-sage { background-color: var(--c-sage); }
+    .bg-warmwhite { background-color: var(--c-warmwhite); }
+    .bg-rosepink { background-color: var(--c-rosepink); }
+    .bg-warmbrown { background-color: var(--c-warmbrown); }
+    .text-warmbrown { color: var(--c-warmbrown); }
+    .text-rosepink { color: var(--c-rosepink); }
+    .text-warmwhite { color: var(--c-warmwhite); }
+    .border-blush { border-color: var(--c-blush); }
+    .border-lavender { border-color: var(--c-lavender); }
+    .border-peach { border-color: var(--c-peach); }
+    .border-sage { border-color: var(--c-sage); }
+    .border-warmwhite { border-color: var(--c-warmwhite); }
+
+    .paper-grain {
+      background-image:
+        radial-gradient(rgba(94, 67, 63, 0.05) 1px, transparent 0),
+        radial-gradient(rgba(217, 107, 148, 0.04) 1px, transparent 0);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+    }
+
+    .stationery-desk-bg {
+      background:
+        radial-gradient(circle at 18% 15%, var(--desk-grad-2) 0%, transparent 48%),
+        radial-gradient(circle at 84% 82%, var(--desk-grad-3) 0%, transparent 52%),
+        linear-gradient(135deg, var(--desk-grad-1) 0%, var(--c-warmwhite) 100%);
+      transition: filter 0.8s ease, background 0.8s ease;
+    }
+
+    .stationery-desk-bg.candlelit {
+      background:
+        radial-gradient(circle at 50% 42%, rgba(255, 218, 172, 0.72) 0%, transparent 60%),
+        radial-gradient(circle at 20% 80%, rgba(246, 198, 214, 0.65) 0%, transparent 52%),
+        linear-gradient(135deg, #FDE5D2 0%, #F8CFD9 100%);
+    }
+
+    .lined-paper {
+      background-color: var(--c-warmwhite);
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 27px,
+        rgba(94, 67, 63, 0.14) 28px
+      );
+    }
+
+    .dot-grid-paper {
+      background-color: var(--c-warmwhite);
+      background-image: radial-gradient(rgba(94, 67, 63, 0.22) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+
+    .washi-tape {
+      background: linear-gradient(90deg, rgba(246, 198, 214, 0.85), rgba(220, 203, 246, 0.85));
+      box-shadow: 0 1px 3px rgba(94, 67, 63, 0.15);
+      clip-path: polygon(2% 0%, 98% 2%, 100% 22%, 97% 50%, 100% 78%, 98% 100%, 2% 98%, 0% 75%, 3% 50%, 0% 25%);
+    }
+
+    .washi-sage {
+      background: repeating-linear-gradient(
+        45deg,
+        rgba(168, 207, 175, 0.78),
+        rgba(168, 207, 175, 0.78) 6px,
+        rgba(255, 250, 245, 0.82) 6px,
+        rgba(255, 250, 245, 0.82) 12px
+      );
+    }
+
+    .washi-peach {
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(244, 185, 168, 0.8),
+        rgba(244, 185, 168, 0.8) 5px,
+        rgba(255, 241, 229, 0.82) 5px,
+        rgba(255, 241, 229, 0.82) 10px
+      );
+    }
+
+    .polaroid-card {
+      background: #FFFAF5;
+      padding: 8px 8px 22px 8px;
+      border-radius: 4px;
+      box-shadow: 0 10px 22px -6px rgba(94, 67, 63, 0.18), 0 2px 6px rgba(94, 67, 63, 0.08);
+      transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.28s ease;
+      cursor: pointer;
+    }
+
+    .polaroid-card:hover {
+      transform: translateY(-5px) scale(1.03) rotate(0deg) !important;
+      box-shadow: 0 16px 28px -6px rgba(94, 67, 63, 0.25);
+    }
+
+    .tactile-btn {
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease, opacity 0.2s ease;
+    }
+    .tactile-btn:hover {
+      transform: translateY(-2px);
+    }
+    .tactile-btn:active {
+      transform: translateY(1px) scale(0.98);
+    }
+
+    /* 3D Open Scrapbook & Spring-Driven Page Leaf */
+    .book-stage {
+      perspective: 2400px;
+      perspective-origin: 50% 48%;
+    }
+
+    .scrapbook-cover {
+      background: linear-gradient(145deg, var(--c-blush) 0%, var(--c-peach) 100%);
+      border-radius: 20px;
+      padding: 10px;
+      box-shadow:
+        0 24px 50px -12px rgba(94, 67, 63, 0.24),
+        0 8px 18px -6px rgba(94, 67, 63, 0.12),
+        inset 0 2px 4px rgba(255, 255, 255, 0.7);
+      position: relative;
+      transform-style: preserve-3d;
+    }
+
+    .book-spine-crease {
+      background: linear-gradient(
+        90deg,
+        rgba(71, 47, 43, 0) 0%,
+        rgba(71, 47, 43, 0.08) 38%,
+        rgba(55, 35, 32, 0.22) 50%,
+        rgba(71, 47, 43, 0.08) 62%,
+        rgba(71, 47, 43, 0) 100%
+      );
+    }
+
+    .page-flip-leaf {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50%;
+      transform-style: preserve-3d;
+      -webkit-transform-style: preserve-3d;
+      will-change: transform;
+      pointer-events: none;
+      z-index: 40;
+    }
+
+    .page-flip-leaf.is-forward {
+      right: 0;
+      transform-origin: left center;
+      -webkit-transform-origin: left center;
+    }
+
+    .page-flip-leaf.is-backward {
+      left: 0;
+      transform-origin: right center;
+      -webkit-transform-origin: right center;
+    }
+
+    .leaf-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      overflow: hidden;
+      background-color: var(--c-warmwhite);
+      transform: translateZ(0.5px);
+    }
+
+    .leaf-front-forward { border-radius: 0 12px 12px 0; }
+    .leaf-back-forward { transform: rotateY(180deg) translateZ(0.5px); border-radius: 12px 0 0 12px; }
+    .leaf-front-backward { border-radius: 12px 0 0 12px; }
+    .leaf-back-backward { transform: rotateY(-180deg) translateZ(0.5px); border-radius: 0 12px 12px 0; }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(2deg); }
+    }
+    @keyframes swayFlower {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(3.5deg); }
+    }
+    @keyframes pulseHeart {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+    @keyframes wobbleSticker {
+      0%, 100% { transform: rotate(-3deg) scale(1); }
+      50% { transform: rotate(5deg) scale(1.08); }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes confettiFall {
+      0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(100vh) rotate(540deg); opacity: 0; }
+    }
+
+    .anim-float { animation: floatSlow 5s ease-in-out infinite; }
+    .anim-sway { animation: swayFlower 5.5s ease-in-out infinite; transform-origin: bottom center; }
+    .anim-heart { animation: pulseHeart 2.2s ease-in-out infinite; }
+    .sticker-interactive { transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1); cursor: pointer; }
+    .sticker-interactive:hover { animation: wobbleSticker 0.6s ease-in-out; }
+    .vinyl-spin { animation: spinSlow 6s linear infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="paper-grain stationery-desk-bg min-h-screen">
+  <!-- Immediate Fallback Banner (automatically hidden once React mounts) -->
+  <div id="boot-fallback" class="min-h-screen flex items-center justify-center p-6 text-center">
+    <div class="max-w-md w-full bg-[#FFFAF5] border-2 border-[#F6C6D6] rounded-2xl p-6 shadow-lg text-[#472F2B]">
+      <div class="text-2xl mb-2 text-[#D96B94]">♡</div>
+      <h1 class="font-serif text-2xl font-bold mb-2">GREY FX — YEAR REPLAY</h1>
+      <p class="text-sm text-[#5E433F] mb-4">A Year Full of Little Moments ♡</p>
+      <p id="boot-status" class="text-xs text-[#5E433F]/80">Preparing your pastel stationery scrapbook…</p>
+    </div>
+  </div>
+
+  <div id="root"></div>
+
+  <!-- Load React 18, ReactDOM 18, and Babel Standalone -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <script type="text/babel">
+    const { useState, useEffect, useRef, useMemo, useCallback, Component } = React;
+
+    /* ============================================================================
+       0. INLINE SVG DATA-URI PHOTOGRAPHS (ZERO EXTERNAL IMAGE / CORS FAILURES)
+       ============================================================================ */
+
+    function makeSvgPhotoDataUri({ bg1, bg2, accent, title, subtitle, emoji }) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+        <defs>
+          <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="${bg1}"/>
+            <stop offset="100%" stop-color="${bg2}"/>
+          </linearGradient>
+        </defs>
+        <rect width="600" height="600" fill="url(#g)"/>
+        <circle cx="110" cy="115" r="78" fill="#FFFFFF" fill-opacity="0.35"/>
+        <circle cx="495" cy="485" r="95" fill="${accent}" fill-opacity="0.22"/>
+        <rect x="44" y="44" width="512" height="512" rx="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="4" stroke-dasharray="10 8"/>
+        <text x="300" y="255" text-anchor="middle" font-size="96">${emoji}</text>
+        <text x="300" y="345" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#472F2B">${title}</text>
+        <text x="300" y="392" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#5E433F">${subtitle}</text>
+      </svg>`;
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    const DEMO_PHOTOS = {
+      coffee: makeSvgPhotoDataUri({ bg1: "#FFF1E5", bg2: "#F6C6D6", accent: "#D96B94", title: "Morning Coffee", subtitle: "Where it all began", emoji: "☕" }),
+      blooms: makeSvgPhotoDataUri({ bg1: "#F8F4FF", bg2: "#F6C6D6", accent: "#895ED4", title: "Little Blooms", subtitle: "Soft spring days", emoji: "🌸" }),
+      sunset: makeSvgPhotoDataUri({ bg1: "#FFF6E8", bg2: "#F4B9A8", accent: "#C86043", title: "Golden Hour", subtitle: "Warm evening skies", emoji: "🌅" }),
+      picnic: makeSvgPhotoDataUri({ bg1: "#F6F8F2", bg2: "#FFF1E5", accent: "#9AC4A3", title: "Sunny Picnic", subtitle: "Slow afternoon talks", emoji: "🧺" }),
+      ocean: makeSvgPhotoDataUri({ bg1: "#EBF6FA", bg2: "#DCCBF6", accent: "#5E8FA8", title: "Breeze & Waves", subtitle: "Big laughs & salt air", emoji: "🌊" }),
+      stars: makeSvgPhotoDataUri({ bg1: "#F3EEFF", bg2: "#F9E2EC", accent: "#895ED4", title: "Late Night Wishes", subtitle: "Under quiet skies", emoji: "✨" }),
+      laughs: makeSvgPhotoDataUri({ bg1: "#FFF1E5", bg2: "#FDE2C4", accent: "#D96B94", title: "Silly Outtakes", subtitle: "Couldn't keep a straight face", emoji: "😂" }),
+      sparklers: makeSvgPhotoDataUri({ bg1: "#FDF2F5", bg2: "#DCCBF6", accent: "#B84770", title: "Bright Sparks", subtitle: "Little celebrations", emoji: "🎇" })
+    };
+
+    /* ============================================================================
+       1. ERROR BOUNDARY FOR GUARANTEED RESILIENCE
+       ============================================================================ */
+
+    class ErrorBoundary extends Component {
+      constructor(props) {
+        super(props);
+        this.state = { hasError: false, errorMessage: "" };
+      }
+
+      static getDerivedStateFromError(error) {
+        return {
+          hasError: true,
+          errorMessage: error && error.message ? error.message : "Something unexpected happened."
+        };
+      }
+
+      render() {
+        if (this.state.hasError) {
+          return (
+            <div className="min-h-screen flex items-center justify-center p-6 bg-cream text-warmbrown">
+              <div className="max-w-md w-full bg-warmwhite border-2 border-blush rounded-2xl p-6 shadow-xl text-center">
+                <div className="text-3xl mb-2 text-rosepink">♡</div>
+                <h2 className="font-serif text-2xl font-bold mb-2">Little Hiccup on the Desk</h2>
+                <p className="text-sm mb-4 opacity-85">{this.state.errorMessage}</p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    this.setState({ hasError: false, errorMessage: "" });
+                    if (this.props.onReset) this.props.onReset();
+                  }}
+                  className="tactile-btn px-5 py-2.5 rounded-full bg-rosepink text-white text-sm font-semibold cursor-pointer"
+                >
+                  Restore Scrapbook ♡
+                </button>
+              </div>
+            </div>
+          );
+        }
+        return this.props.children;
+      }
+    }
+
+    /* ============================================================================
+       2. DATA MODEL, PRESETS & DEFAULT CONTENT
+       ============================================================================ */
+
+    const RELATIONSHIP_PRESETS = {
+      partner: {
+        label: "Romantic Partner ♡",
+        receiverName: "My Favourite Human",
+        senderName: "Yours Always",
+        introCopy: `Hey, you! ♡\n\nBefore this year becomes a memory,\nthere's something special I want you to see.\n\nA little collection of moments,\na few silly memories,\nendless smiles,\nand a whole lot of love.\n\nReady to revisit our little world?`,
+        finalHeadline: "HAPPY NEW YEAR, MY FAVOURITE HUMAN! ♡",
+        finalSubtext: `New year.\nNew memories.\nNew little adventures.\n\nAnd one thing I hope never changes...\n\nHow special you are to me.`,
+        letterBody: `Dear you,\n\nAnother year is coming to an end, and I just wanted to remind you how special you are.\n\nThis year gave us so many little moments. Some made us laugh, some made us smile, and some became memories we will always carry with us.\n\nI hope the coming year brings you happiness, beautiful surprises, peaceful days and countless reasons to smile.\n\nHere's to more adventures, more silly conversations, more photographs and more memories worth keeping.\n\nThank you for being a beautiful part of this chapter.\n\nLet's make the next one even more special.\n\nHappy New Year! ♡`
+      },
+      crush: {
+        label: "Crush / Someone Special ✨",
+        receiverName: "You",
+        senderName: "Someone Who Adores You",
+        introCopy: `Hey, you! ♡\n\nBefore this year wraps up,\nI put together a tiny surprise just for you.\n\nEvery time we talk or hang out,\nit easily becomes my favourite part of the week.\n\nWant to take a little peek inside?`,
+        finalHeadline: "HAPPY NEW YEAR TO MY FAVOURITE PERSON! ✨",
+        finalSubtext: `New year.\nNew excuses to hang out.\nNew little adventures.\n\nAnd I'm really glad our paths crossed this year. ♡`,
+        letterBody: `Hey you,\n\nAs this year comes to a close, I wanted to make something small to tell you how much I've loved getting closer to you.\n\nEvery random conversation, shared laugh, and little moment with you has meant more than you probably realize.\n\nI hope the new year brings you the brightest days, exciting surprises, and everything that makes you smile.\n\nHere's to many more memories together in the year ahead.\n\nHappy New Year! ♡`
+      },
+      bestie: {
+        label: "Best Friend 🌷",
+        receiverName: "Bestie",
+        senderName: "Your Partner in Crime",
+        introCopy: `Hey bestie! ♡\n\nBefore this year officially ends,\nwe NEED to look back at all the chaos and magic we shared.\n\nFrom late-night rants to iconic memories,\nhere is our year in a little scrapbook.\n\nReady to replay our era?`,
+        finalHeadline: "HAPPY NEW YEAR, MY SOULMATE BESTIE! 🥂",
+        finalSubtext: `New year.\nSame chaotic duo.\nEven better memories.\n\nThank you for always being my safe place and biggest cheerleader. ♡`,
+        letterBody: `Dear Bestie,\n\nAnother trip around the sun and I genuinely don't know how I would have done it without you.\n\nThank you for every voice note, every spontaneous plan, every uncontrollable laugh, and every time you showed up when it mattered most.\n\nI hope this coming year brings you everything you've been manifesting and more.\n\nHere's to another year of main-character energy together!\n\nHappy New Year! ♡`
+      },
+      family: {
+        label: "Family Member 🌿",
+        receiverName: "Someone Dear",
+        senderName: "With Love",
+        introCopy: `Hello! ♡\n\nBefore this year becomes a memory,\nI wanted to gather a few of our warmest moments together.\n\nBecause the best part of every year\nis sharing it with family like you.\n\nReady to open our little album?`,
+        finalHeadline: "HAPPY NEW YEAR WITH ALL MY LOVE! 🌸",
+        finalSubtext: `New year.\nNew blessings.\nNew moments to cherish.\n\nThank you for always filling our days with warmth and kindness. ♡`,
+        letterBody: `Dearest you,\n\nAs we say goodbye to this year, I wanted to thank you for all the love, warmth, and support you've shared along the way.\n\nThe little everyday moments we spent together are the ones I treasure most.\n\nWishing you health, peaceful mornings, joyful gatherings, and endless reasons to smile in the year ahead.\n\nHappy New Year! ♡`
+      },
+      custom: {
+        label: "Custom Keepsake ✎",
+        receiverName: "Special Friend",
+        senderName: "Grey FX Creator",
+        introCopy: `Hey, you! ♡\n\nBefore this year becomes a memory,\nhere is a custom little scrapbook made just for you.\n\nReady to flip through our favourite moments?`,
+        finalHeadline: "HAPPY NEW YEAR & CHEERS TO MORE! ♡",
+        finalSubtext: `New year.\nNew stories.\nNew little moments worth keeping. ♡`,
+        letterBody: `Dear friend,\n\nHere is a little collection of moments from this year that meant something special.\n\nWishing you a joyful, peaceful, and bright New Year ahead.\n\nHappy New Year! ♡`
+      }
+    };
+
+    const DEFAULT_EXPERIENCE = {
+      id: "greyfx-year-replay",
+      relationship: "partner",
+      theme: "blush",
+      year: "2026",
+      senderName: "Yours Always",
+      receiverName: "My Favourite Human",
+      coverTitle: "A YEAR FULL OF LITTLE MOMENTS",
+      coverSubtitle: "Every picture has a story. Every little moment has a place here.",
+      introCopy: RELATIONSHIP_PRESETS.partner.introCopy,
+      chapter1: {
+        title: "Where our little story began...",
+        dateBadge: "Chapter 01 • First Spark",
+        story: "It started with a simple hello that quietly turned into my favourite notification, my safest place, and the best part of every single day.",
+        milestones: [
+          { date: "First Hello", text: "The moment everything shifted in the sweetest way." },
+          { date: "First Long Talk", text: "Hours felt like five minutes and I didn't want it to end." },
+          { date: "Our Little Tradition", text: "Inside jokes, shared playlists, and endless smiles." }
+        ],
+        photos: [
+          { id: "c1-1", url: DEMO_PHOTOS.coffee, caption: "Where it all started ☕", date: "Day One", backNote: "I still remember how happy I felt this day." },
+          { id: "c1-2", url: DEMO_PHOTOS.blooms, caption: "Little blooms for you 🌸", date: "Spring", backNote: "Every little detail reminded me of you." }
+        ]
+      },
+      chapter2: {
+        title: "It's always the little things...",
+        subtitle: "Snapshots I never want to lose",
+        photos: [
+          { id: "c2-1", url: DEMO_PHOTOS.sunset, caption: "Golden hour walks ✨", date: "May", backNote: "My favourite view is always right beside you." },
+          { id: "c2-2", url: DEMO_PHOTOS.picnic, caption: "Slow afternoon sun 🧺", date: "July", backNote: "Zero rush, just laughter and warm breeze." },
+          { id: "c2-3", url: DEMO_PHOTOS.ocean, caption: "Breeze & big smiles 🌊", date: "August", backNote: "One of the happiest days of my entire year." },
+          { id: "c2-4", url: DEMO_PHOTOS.stars, caption: "Late night wishes 🌙", date: "October", backNote: "Counting stars and making plans for next year." }
+        ]
+      },
+      chapter3: {
+        title: "Some memories are just too funny!",
+        subtitle: "Certified chaotic & iconic moments",
+        jokes: [
+          { id: "j1", tag: "Core Memory #1", text: "Laughing so hard we couldn't even explain what was funny anymore 😂" },
+          { id: "j2", tag: "Unspoken Rule", text: "Sending 40 messages in a row and replying to only one of them." },
+          { id: "j3", tag: "Plot Twist", text: "Saying 'let's sleep early tonight' and still talking two hours later." }
+        ],
+        photos: [
+          { id: "c3-1", url: DEMO_PHOTOS.laughs, caption: "Outtakes only 😂", date: "Candid", backNote: "10/10 comedy duo, would recommend." },
+          { id: "c3-2", url: DEMO_PHOTOS.sparklers, caption: "Pure chaotic joy ✨", date: "Night Out", backNote: "Definitely couldn't keep a straight face." }
+        ]
+      },
+      chapter4: {
+        title: "If I could relive a few days...",
+        timeline: [
+          { id: "t1", date: "Spring • Sunny Afternoon", location: "Our Favourite Spot", title: "The Day Time Stood Still", caption: "Nothing extraordinary happened, yet everything felt magical just being there together.", photo: DEMO_PHOTOS.picnic },
+          { id: "t2", date: "Summer • Golden Evening", location: "By the Water", title: "Chasing the Sunset", caption: "Warm breeze, favourite songs playing, and the happiest smile.", photo: DEMO_PHOTOS.sunset },
+          { id: "t3", date: "Autumn • Cozy Evening", location: "Corner Table", title: "Coffee & Endless Stories", caption: "Talking about dreams, silly memories, and everything we want to build next.", photo: DEMO_PHOTOS.coffee }
+        ]
+      },
+      chapter5: {
+        title: "Things I hope you never forget...",
+        notes: [
+          { id: "n1", label: "Note 01", color: "bg-blush", text: "Your smile genuinely makes the hardest days feel lighter." },
+          { id: "n2", label: "Note 02", color: "bg-lavender", text: "I love how thoughtful, kind, and effortlessly yourself you are." },
+          { id: "n3", label: "Note 03", color: "bg-peach", text: "Every ordinary errand becomes an adventure when I'm with you." },
+          { id: "n4", label: "Note 04", color: "bg-sage", text: "You are appreciated, admired, and cherished more than words can say." }
+        ]
+      },
+      chapter6: {
+        title: "A little recap of our year!",
+        subtitle: "Every number holds a thousand feelings",
+        stats: [
+          { id: "s1", value: "365", label: "Days Grateful", icon: "♡" },
+          { id: "s2", value: "1,000+", label: "Smiles Shared", icon: "✨" },
+          { id: "s3", value: "∞", label: "Inside Jokes", icon: "🌸" },
+          { id: "s4", value: "1", label: "Favourite Human", icon: "🎀" }
+        ]
+      },
+      chapter7: {
+        title: "One last letter before the new chapter...",
+        letterBody: RELATIONSHIP_PRESETS.partner.letterBody
+      },
+      deskItems: {
+        memoryJarNotes: [
+          "The way your eyes light up when you talk about things you love ♡",
+          "That spontaneous moment we couldn't stop giggling over nothing!",
+          "Every 'text me when you get home' — small words, biggest care.",
+          "Listening to a favourite song and immediately thinking of you 🎶",
+          "Being completely comfortable even in quiet moments together."
+        ],
+        secretEnvelopeText: "Psst... secret note just for you: I'm endlessly glad I get to walk into the new year with you in my life. ♡",
+        scratchSecretText: "🎟️ NEW YEAR VOUCHER: Good for one cozy date, your favourite treat, and unlimited hugs! ♡",
+        musicTitle: "Music Box — Little Moments Lullaby",
+        musicSubtitle: "Soft Pastel Synth Loop",
+        musicCustomUrl: "",
+        loosePolaroids: [
+          { id: "lp1", url: DEMO_PHOTOS.sunset, caption: "Golden hour ♡", date: "Memory #1", backNote: "Always a favourite chapter." },
+          { id: "lp2", url: DEMO_PHOTOS.blooms, caption: "Blooming days 🌸", date: "Memory #2", backNote: "Bringing warmth everywhere." }
+        ]
+      },
+      finale: {
+        headline: RELATIONSHIP_PRESETS.partner.finalHeadline,
+        subtext: RELATIONSHIP_PRESETS.partner.finalSubtext
+      }
+    };
+
+    /* ============================================================================
+       3. DECORATIVE HAND-DRAWN SVG BOTANICALS, BOWS & STICKERS
+       ============================================================================ */
+
+    function BotanicalBranch({ className = "" }) {
+      return (
+        <svg viewBox="0 0 120 140" className={`pointer-events-none select-none ${className}`} fill="none">
+          <path d="M60 135 C58 95, 52 55, 65 18" stroke="#7EA886" strokeWidth="3" strokeLinecap="round" />
+          <path d="M58 95 C38 88, 25 75, 22 62 C36 62, 50 74, 58 95 Z" fill="#A8CFAF" />
+          <path d="M60 72 C80 65, 95 52, 98 38 C84 40, 68 52, 60 72 Z" fill="#9AC4A3" />
+          <path d="M61 48 C44 42, 32 30, 30 18 C43 20, 54 32, 61 48 Z" fill="#A8CFAF" />
+          <g transform="translate(65, 18)">
+            <circle cx="0" cy="-9" r="7" fill="#F6C6D6" />
+            <circle cx="8" cy="-3" r="7" fill="#F6C6D6" />
+            <circle cx="5" cy="7" r="7" fill="#F6C6D6" />
+            <circle cx="-5" cy="7" r="7" fill="#F6C6D6" />
+            <circle cx="-8" cy="-3" r="7" fill="#F6C6D6" />
+            <circle cx="0" cy="0" r="4.5" fill="#F4B9A8" />
+          </g>
+        </svg>
+      );
+    }
+
+    function SatinRibbonBow({ className = "" }) {
+      return (
+        <svg viewBox="0 0 120 70" className={`pointer-events-none select-none ${className}`} fill="none">
+          <path d="M55 36 L34 64 L44 58 L50 66 L58 38 Z" fill="#D96B94" />
+          <path d="M65 36 L86 64 L76 58 L70 66 L62 38 Z" fill="#D96B94" />
+          <path d="M58 34 C34 10, 12 20, 18 38 C23 52, 46 44, 58 36 Z" fill="#F6C6D6" stroke="#D96B94" strokeWidth="1.5" />
+          <path d="M62 34 C86 10, 108 20, 102 38 C97 52, 74 44, 62 36 Z" fill="#F6C6D6" stroke="#D96B94" strokeWidth="1.5" />
+          <rect x="53" y="27" width="14" height="15" rx="6" fill="#D96B94" />
+        </svg>
+      );
+    }
+
+    function CuteSticker({ type = "heart", className = "" }) {
+      const stickers = {
+        heart: (
+          <svg viewBox="0 0 48 48" className="w-full h-full">
+            <path d="M24 41s-15-9.2-15-20.2C9 14.8 13.8 10 19.5 10c3.3 0 6.2 1.6 8 4 1.8-2.4 4.7-4 8-4C41.2 10 46 14.8 46 20.8 46 31.8 31 41 31 41" transform="translate(-3.5, -1)" fill="#D96B94" stroke="#FFFAF5" strokeWidth="3" strokeLinejoin="round" />
+          </svg>
+        ),
+        star: (
+          <svg viewBox="0 0 48 48" className="w-full h-full">
+            <path d="M24 5l5.4 11.6L42 18.4l-9.2 8.8 2.2 12.6L24 33.8l-11 6 2.2-12.6L6 18.4l12.6-1.8z" fill="#F4B9A8" stroke="#FFFAF5" strokeWidth="3" strokeLinejoin="round" />
+          </svg>
+        ),
+        sparkle: (
+          <svg viewBox="0 0 48 48" className="w-full h-full">
+            <path d="M24 4 C25.5 16, 32 22.5, 44 24 C32 25.5, 25.5 32, 24 44 C22.5 32, 16 25.5, 4 24 C16 22.5, 22.5 16, 24 4 Z" fill="#C7B2F0" stroke="#FFFAF5" strokeWidth="2.5" />
+          </svg>
+        ),
+        flower: (
+          <svg viewBox="0 0 48 48" className="w-full h-full">
+            <circle cx="24" cy="13" r="7" fill="#F6C6D6" stroke="#D96B94" strokeWidth="1" />
+            <circle cx="34" cy="20" r="7" fill="#F6C6D6" stroke="#D96B94" strokeWidth="1" />
+            <circle cx="30" cy="32" r="7" fill="#F6C6D6" stroke="#D96B94" strokeWidth="1" />
+            <circle cx="18" cy="32" r="7" fill="#F6C6D6" stroke="#D96B94" strokeWidth="1" />
+            <circle cx="14" cy="20" r="7" fill="#F6C6D6" stroke="#D96B94" strokeWidth="1" />
+            <circle cx="24" cy="23" r="5" fill="#FFF1E5" />
+          </svg>
+        )
+      };
+
+      return (
+        <div className={`sticker-interactive inline-block select-none ${className}`} title="Cute sticker ♡">
+          {stickers[type] || stickers.heart}
+        </div>
+      );
+    }
+
+    function FloatingAmbientParticles({ intense = false }) {
+      const items = useMemo(() => {
+        const count = intense ? 20 : 12;
+        return Array.from({ length: count }).map((_, i) => ({
+          id: i,
+          left: `${(i * 8.3 + 5) % 94}%`,
+          top: `${(i * 12.7 + 7) % 88}%`,
+          delay: `${(i * 0.4) % 4}s`,
+          duration: `${4.5 + (i % 4)}s`,
+          symbol: i % 4 === 0 ? "♡" : i % 4 === 1 ? "✦" : i % 4 === 2 ? "✿" : "❀",
+          color: i % 3 === 0 ? "text-rosepink" : i % 3 === 1 ? "text-warmbrown" : "text-rosepink",
+          size: i % 2 === 0 ? "text-base" : "text-xs"
+        }));
+      }, [intense]);
+
+      return (
+        <div className="fixed inset-0 pointer-events-none overflow-hidden z-0 opacity-45" aria-hidden="true">
+          {items.map((p) => (
+            <span
+              key={p.id}
+              style={{
+                left: p.left,
+                top: p.top,
+                animationDelay: p.delay,
+                animationDuration: p.duration
+              }}
+              className={`absolute anim-float select-none ${p.color} ${p.size}`}
+            >
+              {p.symbol}
+            </span>
+          ))}
+        </div>
+      );
+    }
+
+    /* ============================================================================
+       4. SCENE 01 — MAGICAL INTRODUCTION
+       ============================================================================ */
+
+    function IntroScene({ data, onOpenSurprise, onOpenCustomizer }) {
+      const [opening, setOpening] = useState(false);
+
+      const handleStart = () => {
+        if (opening) return;
+        setOpening(true);
+        setTimeout(() => {
+          onOpenSurprise();
+        }, 700);
+      };
+
+      return (
+        <section className="relative min-h-screen w-full flex flex-col items-center justify-center px-4 py-12 overflow-hidden">
+          <FloatingAmbientParticles intense={opening} />
+
+          {/* Top Bar */}
+          <div className="fixed top-4 inset-x-4 z-30 flex items-center justify-between max-w-5xl mx-auto">
+            <div className="px-3.5 py-1.5 rounded-full bg-warmwhite border border-blush shadow-sm flex items-center gap-2">
+              <span className="w-2 h-2 rounded-full bg-rosepink"></span>
+              <span className="text-xs font-bold tracking-wider uppercase text-warmbrown">GREY FX • YEAR REPLAY</span>
+            </div>
+            <button
+              type="button"
+              onClick={onOpenCustomizer}
+              className="tactile-btn px-3.5 py-1.5 rounded-full bg-warmwhite border border-blush text-xs font-semibold text-warmbrown shadow-sm cursor-pointer"
+            >
+              Personalize Gift ✎
+            </button>
+          </div>
+
+          {/* Swaying Botanicals */}
+          <BotanicalBranch className="w-20 sm:w-28 absolute top-16 left-2 sm:left-10 anim-sway opacity-85" />
+          <BotanicalBranch className="w-20 sm:w-28 absolute bottom-10 right-2 sm:right-12 anim-sway opacity-85 scale-x-[-1]" />
+
+          {/* Scrapbook + Wax-Sealed Envelope Card */}
+          <div
+            className={`relative z-10 max-w-lg w-full transition-all duration-700 ${
+              opening ? "scale-105 opacity-0 -translate-y-3" : "scale-100 opacity-100"
+            }`}
+          >
+            {/* Ribbon-Tied Closed Scrapbook Preview */}
+            <div className="mx-auto mb-[-24px] w-[86%] py-3 px-4 rounded-t-2xl bg-blush border-2 border-warmwhite shadow-md flex flex-col items-center justify-center">
+              <SatinRibbonBow className="w-16 -mt-7" />
+              <span className="font-serif italic text-xs sm:text-sm text-warmbrown font-semibold">
+                For {data.receiverName} • {data.year}
+              </span>
+            </div>
+
+            {/* Envelope Card */}
+            <div className="relative bg-warmwhite rounded-2xl border-2 border-blush shadow-xl p-6 sm:p-9 pt-8 text-center">
+              <div className="mx-auto mb-3 w-11 h-11 rounded-full bg-rosepink text-white shadow flex items-center justify-center anim-heart border-2 border-warmwhite">
+                <span className="text-lg">♡</span>
+              </div>
+
+              <div className="space-y-2 my-3">
+                <p className="font-hand text-2xl sm:text-[28px] leading-[1.35] text-warmbrown whitespace-pre-line">
+                  {data.introCopy}
+                </p>
+              </div>
+
+              <div className="mt-6">
+                <button
+                  type="button"
+                  onClick={handleStart}
+                  className="tactile-btn inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-rosepink text-white font-semibold text-sm sm:text-base tracking-wide shadow-md cursor-pointer"
+                >
+                  <span>OPEN YOUR LITTLE SURPRISE ♡</span>
+                </button>
+                <p className="mt-3 text-xs text-warmbrown/80">
+                  From <span className="font-semibold text-warmbrown">{data.senderName}</span> • Instant access, no login needed
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    /* ============================================================================
+       5. SPECIAL DESK INTERACTIVE OBJECTS
+       ============================================================================ */
+
+    function MemoryJarWidget({ notes }) {
+      const [isOpen, setIsOpen] = useState(false);
+      const [noteIndex, setNoteIndex] = useState(0);
+      const safeNotes = notes && notes.length > 0 ? notes : ["Every little moment with you is my favourite memory ♡"];
+
+      const pickRandomNote = () => {
+        if (safeNotes.length <= 1) {
+          setNoteIndex(0);
+        } else {
+          let next = Math.floor(Math.random() * safeNotes.length);
+          if (next === noteIndex) next = (noteIndex + 1) % safeNotes.length;
+          setNoteIndex(next);
+        }
+        setIsOpen(true);
+      };
+
+      return (
+        <>
+          <button
+            type="button"
+            onClick={pickRandomNote}
+            className="tactile-btn flex items-center gap-2.5 px-3.5 py-2 rounded-2xl bg-warmwhite border border-blush shadow-sm text-left cursor-pointer"
+          >
+            <svg viewBox="0 0 64 76" className="w-9 h-11 shrink-0">
+              <rect x="20" y="3" width="24" height="8" rx="2" fill="#C9967A" />
+              <rect x="17" y="10" width="30" height="5" rx="2" fill="#E8F1F5" stroke="#9BB7C4" strokeWidth="1.2" />
+              <path d="M15 17 C10 21, 9 29, 9 39 L9 63 C9 69, 14 72, 21 72 L43 72 C50 72, 55 69, 55 63 L55 39 C55 29, 54 21, 49 17 Z" fill="#FFFFFF" stroke="#9BB7C4" strokeWidth="2" />
+              <text x="32" y="48" textAnchor="middle" fontSize="18" fill="#D96B94">♡</text>
+            </svg>
+            <div>
+              <div className="text-xs font-bold text-warmbrown">Memory Jar</div>
+              <div className="font-hand text-base text-rosepink leading-none">Tap for a note ♡</div>
+            </div>
+          </button>
+
+          {isOpen && (
+            <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/35" onClick={() => setIsOpen(false)}>
+              <div
+                className="relative max-w-md w-full bg-warmwhite rounded-2xl border-2 border-blush p-6 sm:p-7 shadow-2xl text-center"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <div className="washi-tape w-24 h-4 mx-auto -mt-8 mb-3"></div>
+                <span className="inline-block px-3 py-1 rounded-full bg-blush text-xs font-bold text-warmbrown mb-2">
+                  From the Memory Jar ✨
+                </span>
+                <p className="font-hand text-2xl sm:text-3xl text-warmbrown leading-relaxed my-4">
+                  “{safeNotes[noteIndex]}”
+                </p>
+                <div className="flex flex-wrap items-center justify-center gap-3 mt-5">
+                  <button
+                    type="button"
+                    onClick={pickRandomNote}
+                    className="tactile-btn px-4 py-2 rounded-full bg-rosepink text-white text-xs font-semibold cursor-pointer"
+                  >
+                    Pick Another Note ♡
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setIsOpen(false)}
+                    className="tactile-btn px-4 py-2 rounded-full bg-cream border border-blush text-warmbrown text-xs font-semibold cursor-pointer"
+                  >
+                    Tuck Back In
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+        </>
+      );
+    }
+
+    function SecretEnvelopeWidget({ secretText }) {
+      const [opened, setOpened] = useState(false);
+
+      return (
+        <>
+          <button
+            type="button"
+            onClick={() => setOpened(true)}
+            className="tactile-btn flex items-center gap-2.5 px-3.5 py-2 rounded-2xl bg-warmwhite border border-lavender shadow-sm text-left cursor-pointer"
+          >
+            <div className="w-10 h-8 rounded-md bg-lavender border border-warmbrown/20 flex items-center justify-center shrink-0">
+              <span className="text-sm font-bold text-warmbrown">✉</span>
+            </div>
+            <div>
+              <div className="text-xs font-bold text-warmbrown">Secret Envelope</div>
+              <div className="font-hand text-base text-rosepink leading-none">Psst, open me!</div>
+            </div>
+          </button>
+
+          {opened && (
+            <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/35" onClick={() => setOpened(false)}>
+              <div
+                className="relative max-w-md w-full lined-paper rounded-2xl border-2 border-lavender p-6 sm:p-8 shadow-2xl"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <div className="flex items-center justify-between mb-3">
+                  <span className="px-3 py-1 rounded-full bg-lavender text-xs font-bold text-warmbrown">
+                    💌 Secret Note Unlocked
+                  </span>
+                  <button type="button" onClick={() => setOpened(false)} className="text-warmbrown font-bold text-lg px-2 cursor-pointer">
+                    ×
+                  </button>
+                </div>
+                <p className="font-hand text-2xl sm:text-[26px] text-warmbrown leading-[1.45] mt-2">
+                  {secretText}
+                </p>
+                <div className="mt-6 text-right">
+                  <button
+                    type="button"
+                    onClick={() => setOpened(false)}
+                    className="tactile-btn px-5 py-2 rounded-full bg-lavender text-warmbrown text-xs font-bold cursor-pointer"
+                  >
+                    Keep Secret Safe ♡
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+        </>
+      );
+    }
+
+    function MusicPlayerWidget({ title, subtitle, customUrl }) {
+      const [playing, setPlaying] = useState(false);
+      const [volume, setVolume] = useState(0.5);
+      const [progress, setProgress] = useState(0);
+      const audioRef = useRef(null);
+      const ctxRef = useRef(null);
+      const timerRef = useRef(null);
+
+      const melodyNotes = useMemo(() => [
+        523.25, 659.25, 783.99, 987.77, 783.99, 659.25,
+        587.33, 739.99, 880.00, 739.99, 659.25, 523.25
+      ], []);
+
+      const stopSynth = useCallback(() => {
+        if (timerRef.current) {
+          clearInterval(timerRef.current);
+          timerRef.current = null;
+        }
+      }, []);
+
+      const startSynth = useCallback(() => {
+        stopSynth();
+        try {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          if (!ctxRef.current) ctxRef.current = new AudioCtx();
+          if (ctxRef.current.state === "suspended") ctxRef.current.resume();
+
+          let step = 0;
+          const playBell = () => {
+            if (!ctxRef.current) return;
+            const now = ctxRef.current.currentTime;
+            const osc = ctxRef.current.createOscillator();
+            const gain = ctxRef.current.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(melodyNotes[step % melodyNotes.length], now);
+
+            const peak = Math.max(0.01, volume * 0.12);
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(peak, now + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.0);
+
+            osc.connect(gain);
+            gain.connect(ctxRef.current.destination);
+            osc.start(now);
+            osc.stop(now + 1.05);
+
+            step += 1;
+            setProgress(((step % 24) / 24) * 100);
+          };
+
+          playBell();
+          timerRef.current = setInterval(playBell, 650);
+        } catch (e) {
+          // Audio blocked or unsupported; keep UI responsive
+        }
+      }, [melodyNotes, stopSynth, volume]);
+
+      useEffect(() => {
+        if (audioRef.current) audioRef.current.volume = volume;
+      }, [volume]);
+
+      useEffect(() => {
+        return () => {
+          stopSynth();
+          if (audioRef.current) audioRef.current.pause();
+        };
+      }, [stopSynth]);
+
+      const togglePlay = () => {
+        if (customUrl && audioRef.current) {
+          if (playing) {
+            audioRef.current.pause();
+            setPlaying(false);
+          } else {
+            audioRef.current.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+          }
+        } else {
+          if (playing) {
+            stopSynth();
+            setPlaying(false);
+          } else {
+            startSynth();
+            setPlaying(true);
+          }
+        }
+      };
+
+      return (
+        <div className="flex items-center gap-3 px-3.5 py-2 rounded-2xl bg-warmwhite border border-blush shadow-sm max-w-[270px] w-full">
+          {customUrl && (
+            <audio
+              ref={audioRef}
+              src={customUrl}
+              loop
+              onTimeUpdate={(e) => {
+                const el = e.currentTarget;
+                if (el.duration) setProgress((el.currentTime / el.duration) * 100);
+              }}
+            />
+          )}
+          <button
+            type="button"
+            onClick={togglePlay}
+            className={`w-10 h-10 rounded-full bg-rosepink text-white flex items-center justify-center shrink-0 border-2 border-warmwhite cursor-pointer ${
+              playing ? "vinyl-spin" : ""
+            }`}
+            aria-label={playing ? "Pause music" : "Play music"}
+          >
+            <span className="text-xs font-bold">{playing ? "❚❚" : "▶"}</span>
+          </button>
+          <div className="min-w-0 flex-1">
+            <p className="text-xs font-bold text-warmbrown truncate">{title || "Our Soundtrack"}</p>
+            <p className="text-[10px] text-warmbrown/75 truncate">{customUrl ? "Uploaded MP3" : subtitle}</p>
+            <div className="mt-1 flex items-center gap-2">
+              <div className="flex-1 h-1.5 rounded-full bg-cream overflow-hidden border border-blush/50">
+                <div className="h-full bg-rosepink transition-all duration-300" style={{ width: `${progress}%` }} />
+              </div>
+              <input
+                type="range"
+                min="0"
+                max="1"
+                step="0.05"
+                value={volume}
+                onChange={(e) => setVolume(parseFloat(e.target.value))}
+                aria-label="Music volume"
+                className="w-11 h-1 cursor-pointer"
+              />
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    function ScratchRevealCard({ secretMessage }) {
+      const canvasRef = useRef(null);
+      const [revealed, setRevealed] = useState(false);
+      const isDrawingRef = useRef(false);
+
+      const initCanvas = useCallback(() => {
+        const canvas = canvasRef.current;
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+        const w = canvas.width;
+        const h = canvas.height;
+
+        ctx.globalCompositeOperation = "source-over";
+        const grad = ctx.createLinearGradient(0, 0, w, h);
+        grad.addColorStop(0, "#F6C6D6");
+        grad.addColorStop(0.5, "#DCCBF6");
+        grad.addColorStop(1, "#F4B9A8");
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        ctx.fillStyle = "#472F2B";
+        ctx.font = "600 12px sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("✨ Scratch Here to Reveal ✨", w / 2, h / 2 + 4);
+        setRevealed(false);
+      }, []);
+
+      useEffect(() => {
+        initCanvas();
+      }, [initCanvas, secretMessage]);
+
+      const scratchAt = (clientX, clientY) => {
+        const canvas = canvasRef.current;
+        if (!canvas) return;
+        const rect = canvas.getBoundingClientRect();
+        const x = ((clientX - rect.left) / rect.width) * canvas.width;
+        const y = ((clientY - rect.top) / rect.height) * canvas.height;
+        const ctx = canvas.getContext("2d");
+        ctx.globalCompositeOperation = "destination-out";
+        ctx.beginPath();
+        ctx.arc(x, y, 16, 0, Math.PI * 2);
+        ctx.fill();
+      };
+
+      const checkProgress = () => {
+        const canvas = canvasRef.current;
+        if (!canvas || revealed) return;
+        const ctx = canvas.getContext("2d");
+        const pixels = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+        let transparent = 0;
+        for (let i = 3; i < pixels.length; i += 16) {
+          if (pixels[i] < 128) transparent++;
+        }
+        if (transparent / (pixels.length / 16) > 0.42) {
+          setRevealed(true);
+        }
+      };
+
+      return (
+        <div className="p-3 rounded-2xl bg-warmwhite border border-peach shadow-sm max-w-[270px] w-full">
+          <div className="flex items-center justify-between mb-1">
+            <span className="text-[11px] font-bold text-warmbrown">🎟️ Scratch Keepsake</span>
+            <button
+              type="button"
+              onClick={initCanvas}
+              className="text-[10px] font-semibold text-rosepink underline cursor-pointer"
+            >
+              Reset
+            </button>
+          </div>
+          <div className="relative w-full h-16 rounded-xl overflow-hidden border border-blush bg-cream flex items-center justify-center p-2 text-center">
+            <p className="font-hand text-base leading-tight text-warmbrown select-none">
+              {secretMessage}
+            </p>
+            <canvas
+              ref={canvasRef}
+              width={240}
+              height={64}
+              onMouseDown={(e) => { isDrawingRef.current = true; scratchAt(e.clientX, e.clientY); }}
+              onMouseMove={(e) => { if (isDrawingRef.current) scratchAt(e.clientX, e.clientY); }}
+              onMouseUp={() => { isDrawingRef.current = false; checkProgress(); }}
+              onMouseLeave={() => { if (isDrawingRef.current) { isDrawingRef.current = false; checkProgress(); } }}
+              onTouchStart={(e) => {
+                isDrawingRef.current = true;
+                const t = e.touches[0];
+                if (t) scratchAt(t.clientX, t.clientY);
+              }}
+              onTouchMove={(e) => {
+                if (!isDrawingRef.current) return;
+                const t = e.touches[0];
+                if (t) scratchAt(t.clientX, t.clientY);
+              }}
+              onTouchEnd={() => { isDrawingRef.current = false; checkProgress(); }}
+              className={`absolute inset-0 w-full h-full cursor-crosshair touch-none transition-opacity duration-300 ${
+                revealed ? "opacity-0 pointer-events-none" : "opacity-100"
+              }`}
+            />
+          </div>
+        </div>
+      );
+    }
+
+    function PolaroidPhoto({ photo, rotation = -2, tapeClass = "washi-tape", sizeClass = "w-32 sm:w-40", onSelect }) {
+      return (
+        <div
+          onClick={() => onSelect && onSelect(photo)}
+          style={{ transform: `rotate(${rotation}deg)` }}
+          className={`polaroid-card relative select-none ${sizeClass}`}
+        >
+          <div className={`${tapeClass} w-12 h-3.5 mx-auto -mt-3 mb-1`} />
+          <div className="aspect-square w-full overflow-hidden rounded-[2px] bg-cream">
+            <img src={photo.url} alt={photo.caption} className="w-full h-full object-cover" />
+          </div>
+          <p className="font-hand text-base sm:text-lg text-warmbrown text-center mt-1.5 leading-tight truncate">
+            {photo.caption}
+          </p>
+          {photo.date && (
+            <span className="block text-center text-[10px] text-warmbrown/75 font-sans">
+              {photo.date}
+            </span>
+          )}
+        </div>
+      );
+    }
+
+    function PolaroidLightboxModal({ photo, onClose }) {
+      const [flipped, setFlipped] = useState(false);
+
+      useEffect(() => {
+        setFlipped(false);
+      }, [photo]);
+
+      if (!photo) return null;
+
+      return (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40"
+          onClick={onClose}
+        >
+          <div
+            className="relative max-w-sm w-full bg-warmwhite p-4 pb-6 rounded-2xl shadow-2xl border-2 border-blush"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {!flipped ? (
+              <>
+                <div className="aspect-square w-full rounded-lg overflow-hidden bg-cream">
+                  <img src={photo.url} alt={photo.caption} className="w-full h-full object-cover" />
+                </div>
+                <div className="mt-3 text-center">
+                  <p className="font-hand text-2xl sm:text-3xl text-warmbrown">{photo.caption}</p>
+                  {photo.date && <p className="text-xs text-warmbrown/75 mt-0.5">{photo.date}</p>}
+                </div>
+              </>
+            ) : (
+              <div className="aspect-square w-full rounded-lg lined-paper border border-blush p-6 flex flex-col items-center justify-center text-center">
+                <span className="text-xs uppercase tracking-wider text-rosepink font-bold mb-2">Back of Polaroid ♡</span>
+                <p className="font-hand text-2xl sm:text-3xl text-warmbrown leading-relaxed">
+                  {photo.backNote || "A moment I'll always keep close to my heart."}
+                </p>
+              </div>
+            )}
+
+            <div className="mt-4 flex items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={() => setFlipped(!flipped)}
+                className="tactile-btn px-4 py-2 rounded-full bg-blush text-warmbrown text-xs font-bold cursor-pointer"
+              >
+                {flipped ? "View Photo ↻" : "Flip Back for Note ↺"}
+              </button>
+              <button
+                type="button"
+                onClick={onClose}
+                className="tactile-btn px-4 py-2 rounded-full bg-warmbrown text-warmwhite text-xs font-bold cursor-pointer"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    /* ============================================================================
+       6. ALL 7 SCRAPBOOK CHAPTERS + COVER SPREAD RENDERER
+       ============================================================================ */
+
+    function getSpreadPages({
+      spreadIndex,
+      data,
+      openNoteIds,
+      onToggleNote,
+      letterOpened,
+      onOpenLetter,
+      onSelectPhoto,
+      onGoNext,
+      onFinishBook
+    }) {
+      /* SPREAD 0: COVER & TITLE */
+      if (spreadIndex === 0) {
+        const leftPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between bg-warmwhite relative">
+            <div className="flex items-center justify-between">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-rosepink">GREY FX • {data.year}</span>
+              <CuteSticker type="flower" className="w-7 h-7" />
+            </div>
+
+            <div className="my-auto text-center space-y-3 py-4">
+              <div className="washi-tape w-24 h-4 mx-auto"></div>
+              <h1 className="font-serif text-2xl sm:text-3xl font-bold text-warmbrown leading-tight">
+                {data.coverTitle}
+              </h1>
+              <p className="font-hand text-xl sm:text-2xl text-warmbrown/90 leading-snug">
+                {data.coverSubtitle}
+              </p>
+            </div>
+
+            <div className="flex items-center justify-between text-xs text-warmbrown/80 border-t border-blush/50 pt-2.5">
+              <span>For: <strong>{data.receiverName}</strong></span>
+              <span>From: <strong>{data.senderName}</strong></span>
+            </div>
+          </div>
+        );
+
+        const rightPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between dot-grid-paper relative">
+            <div className="flex justify-end">
+              <CuteSticker type="heart" className="w-7 h-7" />
+            </div>
+
+            <div className="my-auto flex flex-col items-center text-center gap-4">
+              <PolaroidPhoto
+                photo={data.chapter1.photos[0] || { url: DEMO_PHOTOS.coffee, caption: "Our Year ♡", date: data.year }}
+                rotation={3}
+                tapeClass="washi-sage"
+                sizeClass="w-36 sm:w-44"
+                onSelect={onSelectPhoto}
+              />
+              <p className="font-hand text-xl text-warmbrown">
+                Turn the page to begin our story ♡
+              </p>
+            </div>
+
+            <div className="flex items-center justify-between">
+              <span className="text-[11px] text-warmbrown/70">Page 01</span>
+              <button
+                type="button"
+                onClick={onGoNext}
+                className="tactile-btn px-4 py-1.5 rounded-full bg-blush text-warmbrown text-xs font-bold cursor-pointer"
+              >
+                Next Page →
+              </button>
+            </div>
+          </div>
+        );
+
+        return { leftPage, rightPage };
+      }
+
+      /* SPREAD 1: CHAPTER 01 — THE BEGINNING */
+      if (spreadIndex === 1) {
+        const ch = data.chapter1;
+        const leftPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between lined-paper">
+            <div>
+              <span className="inline-block px-2.5 py-0.5 rounded-full bg-blush text-[11px] font-bold text-warmbrown mb-2">
+                {ch.dateBadge}
+              </span>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-warmbrown leading-snug">
+                {ch.title}
+              </h2>
+              <p className="font-hand text-xl sm:text-2xl text-warmbrown leading-relaxed mt-3">
+                {ch.story}
+              </p>
+            </div>
+
+            <div className="space-y-2 mt-4">
+              {ch.milestones.map((m, idx) => (
+                <div key={idx} className="p-2.5 rounded-xl bg-cream border border-blush/70">
+                  <div className="text-[11px] font-bold text-rosepink">{m.date}</div>
+                  <div className="text-xs text-warmbrown">{m.text}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        );
+
+        const rightPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between bg-warmwhite">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-bold text-warmbrown">Early Snapshots</span>
+              <CuteSticker type="sparkle" className="w-7 h-7" />
+            </div>
+
+            <div className="my-auto grid grid-cols-1 sm:grid-cols-2 gap-3 place-items-center py-2">
+              {ch.photos.slice(0, 2).map((p, idx) => (
+                <PolaroidPhoto
+                  key={p.id || idx}
+                  photo={p}
+                  rotation={idx % 2 === 0 ? -3 : 3}
+                  tapeClass={idx % 2 === 0 ? "washi-tape" : "washi-peach"}
+                  sizeClass="w-32 sm:w-36"
+                  onSelect={onSelectPhoto}
+                />
+              ))}
+            </div>
+
+            <div className="flex items-center justify-between pt-2 border-t border-blush/50">
+              <span className="text-[11px] text-warmbrown/70">Chapter 01</span>
+              <button type="button" onClick={onGoNext} className="tactile-btn text-xs font-bold text-rosepink cursor-pointer">
+                Chapter 02 →
+              </button>
+            </div>
+          </div>
+        );
+
+        return { leftPage, rightPage };
+      }
+
+      /* SPREAD 2: CHAPTER 02 — LITTLE MOMENTS, BIG MEMORIES (POLAROID COLLAGE) */
+      if (spreadIndex === 2) {
+        const ch = data.chapter2;
+        const leftPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between dot-grid-paper">
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-rosepink">Chapter 02</span>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-warmbrown leading-snug">
+                {ch.title}
+              </h2>
+              <p className="font-hand text-xl text-warmbrown/90 mt-1">{ch.subtitle}</p>
+            </div>
+
+            <div className="my-auto grid grid-cols-2 gap-3 place-items-center py-2">
+              {ch.photos.slice(0, 2).map((p, idx) => (
+                <PolaroidPhoto
+                  key={p.id || idx}
+                  photo={p}
+                  rotation={idx === 0 ? -4 : 3}
+                  tapeClass="washi-tape"
+                  sizeClass="w-28 sm:w-32"
+                  onSelect={onSelectPhoto}
+                />
+              ))}
+            </div>
+
+            <p className="text-[11px] text-warmbrown/75 text-center">Tap any Polaroid to enlarge & flip ♡</p>
+          </div>
+        );
+
+        const rightPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between bg-warmwhite">
+            <div className="flex items-center justify-between">
+              <CuteSticker type="flower" className="w-7 h-7" />
+              <CuteSticker type="star" className="w-7 h-7" />
+            </div>
+
+            <div className="my-auto grid grid-cols-2 gap-3 place-items-center py-2">
+              {ch.photos.slice(2, 4).map((p, idx) => (
+                <PolaroidPhoto
+                  key={p.id || idx}
+                  photo={p}
+                  rotation={idx === 0 ? 3 : -3}
+                  tapeClass="washi-sage"
+                  sizeClass="w-28 sm:w-32"
+                  onSelect={onSelectPhoto}
+                />
+              ))}
+            </div>
+
+            <div className="flex items-center justify-between pt-2 border-t border-blush/50">
+              <span className="text-[11px] text-warmbrown/70">Chapter 02</span>
+              <button type="button" onClick={onGoNext} className="tactile-btn text-xs font-bold text-rosepink cursor-pointer">
+                Chapter 03 →
+              </button>
+            </div>
+          </div>
+        );
+
+        return { leftPage, rightPage };
+      }
+
+      /* SPREAD 3: CHAPTER 03 — THE FUNNY SIDE OF US */
+      if (spreadIndex === 3) {
+        const ch = data.chapter3;
+        const leftPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between bg-warmwhite">
+            <div>
+              <div className="flex items-center justify-between">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-rosepink">Chapter 03</span>
+                <CuteSticker type="star" className="w-7 h-7" />
+              </div>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-warmbrown leading-snug">
+                {ch.title}
+              </h2>
+              <p className="text-xs text-warmbrown/80 mt-0.5">{ch.subtitle}</p>
+            </div>
+
+            <div className="space-y-2.5 my-3">
+              {ch.jokes.map((j) => (
+                <div key={j.id} className="p-3 rounded-xl bg-cream border border-peach">
+                  <span className="inline-block px-2 py-0.5 rounded-full bg-peach text-[10px] font-bold text-warmbrown mb-1">
+                    {j.tag}
+                  </span>
+                  <p className="font-hand text-xl text-warmbrown leading-snug">{j.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        );
+
+        const rightPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between dot-grid-paper">
+            <div className="my-auto grid grid-cols-1 sm:grid-cols-2 gap-3 place-items-center py-2">
+              {ch.photos.slice(0, 2).map((p, idx) => (
+                <PolaroidPhoto
+                  key={p.id || idx}
+                  photo={p}
+                  rotation={idx === 0 ? -3 : 4}
+                  tapeClass="washi-peach"
+                  sizeClass="w-32 sm:w-36"
+                  onSelect={onSelectPhoto}
+                />
+              ))}
+            </div>
+
+            <div className="flex items-center justify-between pt-2 border-t border-blush/50">
+              <span className="text-[11px] text-warmbrown/70">Chapter 03</span>
+              <button type="button" onClick={onGoNext} className="tactile-btn text-xs font-bold text-rosepink cursor-pointer">
+                Chapter 04 →
+              </button>
+            </div>
+          </div>
+        );
+
+        return { leftPage, rightPage };
+      }
+
+      /* SPREAD 4: CHAPTER 04 — OUR FAVOURITE MOMENTS (TIMELINE) */
+      if (spreadIndex === 4) {
+        const ch = data.chapter4;
+        const leftPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between lined-paper">
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-rosepink">Chapter 04</span>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-warmbrown leading-snug">
+                {ch.title}
+              </h2>
+            </div>
+
+            <div className="space-y-3 my-auto py-2">
+              {ch.timeline.map((item, idx) => (
+                <div key={item.id || idx} className="p-3 rounded-xl bg-warmwhite border border-blush shadow-xs">
+                  <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] font-bold text-rosepink">
+                    <span>{item.date}</span>
+                    {item.location && <span className="text-warmbrown/75">📍 {item.location}</span>}
+                  </div>
+                  <h3 className="font-serif font-bold text-base text-warmbrown mt-0.5">{item.title}</h3>
+                  <p className="font-hand text-lg text-warmbrown leading-snug mt-0.5">{item.caption}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        );
+
+        const rightPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between bg-warmwhite">
+            <div className="flex items-center justify-between">
+              <span className="text-xs font-bold text-warmbrown">Journal Keepsakes</span>
+              <CuteSticker type="heart" className="w-7 h-7" />
+            </div>
+
+            <div className="my-auto flex flex-col items-center gap-3 py-2">
+              {ch.timeline[0] && (
+                <PolaroidPhoto
+                  photo={{
+                    url: ch.timeline[0].photo,
+                    caption: ch.timeline[0].title,
+                    date: ch.timeline[0].date,
+                    backNote: ch.timeline[0].caption
+                  }}
+                  rotation={-2}
+                  tapeClass="washi-tape"
+                  sizeClass="w-36 sm:w-44"
+                  onSelect={onSelectPhoto}
+                />
+              )}
+            </div>
+
+            <div className="flex items-center justify-between pt-2 border-t border-blush/50">
+              <span className="text-[11px] text-warmbrown/70">Chapter 04</span>
+              <button type="button" onClick={onGoNext} className="tactile-btn text-xs font-bold text-rosepink cursor-pointer">
+                Chapter 05 →
+              </button>
+            </div>
+          </div>
+        );
+
+        return { leftPage, rightPage };
+      }
+
+      /* SPREAD 5: CHAPTER 05 — LITTLE THINGS I LOVE (UNFOLDABLE NOTES) */
+      if (spreadIndex === 5) {
+        const ch = data.chapter5;
+        const leftPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between bg-warmwhite">
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-rosepink">Chapter 05</span>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-warmbrown leading-snug">
+                {ch.title}
+              </h2>
+              <p className="text-xs text-warmbrown/80 mt-1">Tap each folded note to read it ♡</p>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-auto py-3">
+              {ch.notes.slice(0, 2).map((note) => {
+                const isOpen = !!openNoteIds[note.id];
+                return (
+                  <button
+                    key={note.id}
+                    type="button"
+                    onClick={() => onToggleNote(note.id)}
+                    className={`tactile-btn p-3.5 rounded-2xl border border-warmbrown/20 text-left min-h-[110px] flex flex-col justify-between cursor-pointer ${note.color}`}
+                  >
+                    <span className="text-[11px] font-bold text-warmbrown">{note.label}</span>
+                    {isOpen ? (
+                      <p className="font-hand text-xl text-warmbrown leading-snug mt-1">{note.text}</p>
+                    ) : (
+                      <span className="font-hand text-xl text-warmbrown/85">Tap to unfold ♡</span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        );
+
+        const rightPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between dot-grid-paper">
+            <div className="flex justify-end">
+              <CuteSticker type="sparkle" className="w-7 h-7" />
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 my-auto py-3">
+              {ch.notes.slice(2, 4).map((note) => {
+                const isOpen = !!openNoteIds[note.id];
+                return (
+                  <button
+                    key={note.id}
+                    type="button"
+                    onClick={() => onToggleNote(note.id)}
+                    className={`tactile-btn p-3.5 rounded-2xl border border-warmbrown/20 text-left min-h-[110px] flex flex-col justify-between cursor-pointer ${note.color}`}
+                  >
+                    <span className="text-[11px] font-bold text-warmbrown">{note.label}</span>
+                    {isOpen ? (
+                      <p className="font-hand text-xl text-warmbrown leading-snug mt-1">{note.text}</p>
+                    ) : (
+                      <span className="font-hand text-xl text-warmbrown/85">Tap to unfold ♡</span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="flex items-center justify-between pt-2 border-t border-blush/50">
+              <span className="text-[11px] text-warmbrown/70">Chapter 05</span>
+              <button type="button" onClick={onGoNext} className="tactile-btn text-xs font-bold text-rosepink cursor-pointer">
+                Chapter 06 →
+              </button>
+            </div>
+          </div>
+        );
+
+        return { leftPage, rightPage };
+      }
+
+      /* SPREAD 6: CHAPTER 06 — OUR YEAR IN NUMBERS */
+      if (spreadIndex === 6) {
+        const ch = data.chapter6;
+        const leftPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between bg-warmwhite">
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-rosepink">Chapter 06</span>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-warmbrown leading-snug">
+                {ch.title}
+              </h2>
+              <p className="font-hand text-xl text-warmbrown/90 mt-1">{ch.subtitle}</p>
+            </div>
+
+            <div className="grid grid-cols-2 gap-3 my-auto py-3">
+              {ch.stats.map((st, idx) => (
+                <div
+                  key={st.id || idx}
+                  className="p-3.5 rounded-2xl bg-cream border border-blush text-center flex flex-col items-center justify-center"
+                >
+                  <span className="text-lg mb-1">{st.icon || "♡"}</span>
+                  <span className="font-serif text-2xl sm:text-3xl font-bold text-rosepink">{st.value}</span>
+                  <span className="text-xs font-semibold text-warmbrown mt-1">{st.label}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        );
+
+        const rightPage = (
+          <div className="h-full p-5 sm:p-7 flex flex-col justify-between dot-grid-paper">
+            <div className="my-auto text-center space-y-3 px-2">
+              <CuteSticker type="flower" className="w-10 h-10 mx-auto" />
+              <p className="font-hand text-2xl text-warmbrown leading-relaxed">
+                Every single number is just a tiny clue to how much this year meant ♡
+              </p>
+              <p className="text-xs text-warmbrown/75">
+                Tip: Click "Personalize Gift" anytime to edit any number or memory.
+              </p>
+            </div>
+
+            <div className="flex items-center justify-between pt-2 border-t border-blush/50">
+              <span className="text-[11px] text-warmbrown/70">Chapter 06</span>
+              <button type="button" onClick={onGoNext} className="tactile-btn text-xs font-bold text-rosepink cursor-pointer">
+                Final Letter →
+              </button>
+            </div>
+          </div>
+        );
+
+        return { leftPage, rightPage };
+      }
+
+      /* SPREAD 7: CHAPTER 07 — A LETTER FOR THE NEW YEAR */
+      const ch7 = data.chapter7;
+      const leftPage = (
+        <div className="h-full p-5 sm:p-7 flex flex-col justify-between bg-warmwhite">
+          <div>
+            <span className="text-[11px] font-bold uppercase tracking-wider text-rosepink">Chapter 07</span>
+            <h2 className="font-serif text-xl sm:text-2xl font-bold text-warmbrown leading-snug">
+              {ch7.title}
+            </h2>
+          </div>
+
+          <div
+            onClick={onOpenLetter}
+            className="my-auto w-full p-5 rounded-2xl bg-blush border-2 border-warmwhite shadow-md cursor-pointer text-center space-y-2"
+          >
+            <div className="w-10 h-10 rounded-full bg-rosepink text-white mx-auto flex items-center justify-center font-bold">
+              ♡
+            </div>
+            <p className="font-serif italic text-lg font-bold text-warmbrown">
+              {letterOpened ? "Letter Unfolded Below 💌" : "Tap to Open New Year Letter 💌"}
+            </p>
+            <p className="text-xs text-warmbrown/85">From {data.senderName} to {data.receiverName}</p>
+          </div>
+
+          <div className="text-xs text-warmbrown/75 text-center">
+            Ready for the New Year celebration?
+          </div>
+        </div>
+      );
+
+      const rightPage = (
+        <div className="h-full p-5 sm:p-7 flex flex-col justify-between lined-paper overflow-y-auto">
+          {!letterOpened ? (
+            <div className="my-auto text-center space-y-3">
+              <p className="font-hand text-2xl text-warmbrown">
+                A handwritten letter is waiting inside the envelope ♡
+              </p>
+              <button
+                type="button"
+                onClick={onOpenLetter}
+                className="tactile-btn px-5 py-2 rounded-full bg-rosepink text-white text-xs font-semibold cursor-pointer"
+              >
+                Open Letter ♡
+              </button>
+            </div>
+          ) : (
+            <div className="space-y-3">
+              <p className="font-hand text-xl sm:text-2xl text-warmbrown leading-[1.45] whitespace-pre-line">
+                {ch7.letterBody}
+              </p>
+              <p className="font-hand text-xl text-rosepink font-bold pt-1">
+                — {data.senderName} ♡
+              </p>
+            </div>
+          )}
+
+          <div className="mt-4 pt-2 border-t border-blush/60 flex items-center justify-between">
+            <span className="text-[11px] text-warmbrown/70">Chapter 07</span>
+            <button
+              type="button"
+              onClick={onFinishBook}
+              className="tactile-btn px-4 py-1.5 rounded-full bg-rosepink text-white text-xs font-bold cursor-pointer"
+            >
+              Celebrate New Year ✨
+            </button>
+          </div>
+        </div>
+      );
+
+      return { leftPage, rightPage };
+    }
+
+    /* ============================================================================
+       7. SCENE 02 — INTERACTIVE SCRAPBOOK DESK WITH SPRING 3D PAGE TURN
+       ============================================================================ */
+
+    function ScrapbookDeskScene({ data, onTriggerFinale, onOpenCustomizer }) {
+      const totalSpreads = 8; // 0 = Cover, 1..7 = Chapters 01..07
+      const [spreadIndex, setSpreadIndex] = useState(0);
+      const [mobileSide, setMobileSide] = useState("right");
+      const [selectedPhoto, setSelectedPhoto] = useState(null);
+      const [openNoteIds, setOpenNoteIds] = useState({});
+      const [letterOpened, setLetterOpened] = useState(false);
+
+      // Spring-driven 3D leaf animation state
+      const [turnSession, setTurnSession] = useState(null);
+      const [turnAngle, setTurnAngle] = useState(0);
+      const animFrameRef = useRef(null);
+      const touchStartXRef = useRef(null);
+
+      const handleToggleNote = useCallback((id) => {
+        setOpenNoteIds((prev) => ({ ...prev, [id]: !prev[id] }));
+      }, []);
+
+      const handleOpenLetter = useCallback(() => {
+        setLetterOpened(true);
+      }, []);
+
+      const animateTurnTo = useCallback((direction, targetIdx) => {
+        if (animFrameRef.current) cancelAnimationFrame(animFrameRef.current);
+
+        setTurnSession({ direction, targetIndex: targetIdx });
+        const startTime = performance.now();
+        const duration = 560; // Smooth tactile page flip duration (ms)
+
+        const step = (now) => {
+          const elapsed = now - startTime;
+          const t = Math.min(1, elapsed / duration);
+          // Smooth ease-in-out cubic
+          const eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+          const deg = direction === "forward" ? -180 * eased : 180 * eased;
+          setTurnAngle(deg);
+
+          if (t < 1) {
+            animFrameRef.current = requestAnimationFrame(step);
+          } else {
+            setSpreadIndex(targetIdx);
+            setTurnSession(null);
+            setTurnAngle(0);
+            setMobileSide(direction === "forward" ? "left" : "right");
+          }
+        };
+
+        animFrameRef.current = requestAnimationFrame(step);
+      }, []);
+
+      useEffect(() => {
+        return () => {
+          if (animFrameRef.current) cancelAnimationFrame(animFrameRef.current);
+        };
+      }, []);
+
+      const goNext = useCallback(() => {
+        if (turnSession) return;
+        if (spreadIndex < totalSpreads - 1) {
+          animateTurnTo("forward", spreadIndex + 1);
+        } else {
+          onTriggerFinale();
+        }
+      }, [turnSession, spreadIndex, totalSpreads, animateTurnTo, onTriggerFinale]);
+
+      const goPrev = useCallback(() => {
+        if (turnSession || spreadIndex <= 0) return;
+        animateTurnTo("backward", spreadIndex - 1);
+      }, [turnSession, spreadIndex, animateTurnTo]);
+
+      // Keyboard Left/Right navigation
+      useEffect(() => {
+        const onKeyDown = (e) => {
+          if (e.target && ["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
+          if (e.key === "ArrowRight") goNext();
+          if (e.key === "ArrowLeft") goPrev();
+        };
+        window.addEventListener("keydown", onKeyDown);
+        return () => window.removeEventListener("keydown", onKeyDown);
+      }, [goNext, goPrev]);
+
+      const currentPages = getSpreadPages({
+        spreadIndex,
+        data,
+        openNoteIds,
+        onToggleNote: handleToggleNote,
+        letterOpened,
+        onOpenLetter: handleOpenLetter,
+        onSelectPhoto: setSelectedPhoto,
+        onGoNext: goNext,
+        onFinishBook: onTriggerFinale
+      });
+
+      const targetPages = turnSession
+        ? getSpreadPages({
+            spreadIndex: turnSession.targetIndex,
+            data,
+            openNoteIds,
+            onToggleNote: handleToggleNote,
+            letterOpened,
+            onOpenLetter: handleOpenLetter,
+            onSelectPhoto: setSelectedPhoto,
+            onGoNext: goNext,
+            onFinishBook: onTriggerFinale
+          })
+        : null;
+
+      // Underlying static pages during a 3D turn
+      const baseLeftPage = turnSession && turnSession.direction === "backward" ? targetPages.leftPage : currentPages.leftPage;
+      const baseRightPage = turnSession && turnSession.direction === "forward" ? targetPages.rightPage : currentPages.rightPage;
+
+      const chapterLabel = spreadIndex === 0 ? "Cover" : `Chapter 0${spreadIndex}`;
+
+      return (
+        <section className="relative min-h-screen w-full flex flex-col justify-between px-3 sm:px-6 py-4 max-w-6xl mx-auto z-10">
+          <FloatingAmbientParticles />
+
+          {/* Top Navigation Bar */}
+          <header className="flex flex-wrap items-center justify-between gap-2 bg-warmwhite/95 border border-blush rounded-2xl px-3.5 py-2 shadow-sm z-20">
+            <div className="flex items-center gap-2">
+              <span className="text-xs font-bold uppercase tracking-wider text-rosepink">GREY FX</span>
+              <span className="text-xs font-semibold text-warmbrown">• {chapterLabel} ({spreadIndex + 1}/{totalSpreads})</span>
+            </div>
+
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={onOpenCustomizer}
+                className="tactile-btn px-3 py-1.5 rounded-full bg-cream border border-blush text-xs font-semibold text-warmbrown cursor-pointer"
+              >
+                Personalize ✎
+              </button>
+              <button
+                type="button"
+                onClick={onTriggerFinale}
+                className="tactile-btn px-3 py-1.5 rounded-full bg-rosepink text-white text-xs font-semibold cursor-pointer"
+              >
+                Finale ♡
+              </button>
+            </div>
+          </header>
+
+          {/* Desk Keepsakes Strip (Top/Around Desk) */}
+          <div className="my-3 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 z-20">
+            <MemoryJarWidget notes={data.deskItems.memoryJarNotes} />
+            <SecretEnvelopeWidget secretText={data.deskItems.secretEnvelopeText} />
+            <MusicPlayerWidget
+              title={data.deskItems.musicTitle}
+              subtitle={data.deskItems.musicSubtitle}
+              customUrl={data.deskItems.musicCustomUrl}
+            />
+            <ScratchRevealCard secretMessage={data.deskItems.scratchSecretText} />
+          </div>
+
+          {/* Mobile Page Switcher (Left / Right page) */}
+          <div className="flex md:hidden items-center justify-center gap-2 mb-2 z-20">
+            <button
+              type="button"
+              onClick={() => setMobileSide("left")}
+              className={`px-3.5 py-1 rounded-full text-xs font-bold border cursor-pointer ${
+                mobileSide === "left" ? "bg-rosepink text-white border-rosepink" : "bg-warmwhite text-warmbrown border-blush"
+              }`}
+            >
+              Left Page
+            </button>
+            <button
+              type="button"
+              onClick={() => setMobileSide("right")}
+              className={`px-3.5 py-1 rounded-full text-xs font-bold border cursor-pointer ${
+                mobileSide === "right" ? "bg-rosepink text-white border-rosepink" : "bg-warmwhite text-warmbrown border-blush"
+              }`}
+            >
+              Right Page
+            </button>
+          </div>
+
+          {/* Central Open Scrapbook Stage */}
+          <div
+            className="book-stage w-full my-auto z-20"
+            onTouchStart={(e) => {
+              touchStartXRef.current = e.touches[0]?.clientX ?? null;
+            }}
+            onTouchEnd={(e) => {
+              if (touchStartXRef.current === null) return;
+              const endX = e.changedTouches[0]?.clientX ?? touchStartXRef.current;
+              const diff = touchStartXRef.current - endX;
+              touchStartXRef.current = null;
+              if (Math.abs(diff) > 45) {
+                if (diff > 0) goNext();
+                else goPrev();
+              }
+            }}
+          >
+            <div className="scrapbook-cover w-full">
+              {/* Mobile Single-Page View */}
+              <div className="block md:hidden rounded-xl overflow-hidden bg-warmwhite min-h-[420px]">
+                {mobileSide === "left" ? currentPages.leftPage : currentPages.rightPage}
+              </div>
+
+              {/* Desktop Two-Page Open Spread with 3D Flipping Leaf */}
+              <div className="hidden md:grid md:grid-cols-2 rounded-xl overflow-hidden bg-warmwhite min-h-[450px] relative">
+                {/* Left Page */}
+                <div className="border-r border-warmbrown/10 overflow-hidden relative">
+                  {baseLeftPage}
+                </div>
+
+                {/* Right Page */}
+                <div className="overflow-hidden relative">
+                  {baseRightPage}
+                </div>
+
+                {/* Center Book Spine Shadow */}
+                <div className="book-spine-crease pointer-events-none absolute inset-y-0 left-1/2 -translate-x-1/2 w-8 z-30" />
+
+                {/* Active 3D Flipping Leaf */}
+                {turnSession && targetPages && (
+                  <div
+                    style={{
+                      transform: `rotateY(${turnAngle}deg)`
+                    }}
+                    className={`page-flip-leaf ${
+                      turnSession.direction === "forward" ? "is-forward" : "is-backward"
+                    }`}
+                  >
+                    {turnSession.direction === "forward" ? (
+                      <>
+                        <div className="leaf-face leaf-front-forward">
+                          {currentPages.rightPage}
+                        </div>
+                        <div className="leaf-face leaf-back-forward">
+                          {targetPages.leftPage}
+                        </div>
+                      </>
+                    ) : (
+                      <>
+                        <div className="leaf-face leaf-front-backward">
+                          {currentPages.leftPage}
+                        </div>
+                        <div className="leaf-face leaf-back-backward">
+                          {targetPages.rightPage}
+                        </div>
+                      </>
+                    )}
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+
+          {/* Loose Desk Polaroids & Page Turn Controls */}
+          <footer className="mt-4 flex flex-col sm:flex-row items-center justify-between gap-3 z-20">
+            <div className="flex items-center gap-3">
+              {data.deskItems.loosePolaroids.slice(0, 2).map((lp, idx) => (
+                <div
+                  key={lp.id || idx}
+                  onClick={() => setSelectedPhoto(lp)}
+                  className="tactile-btn flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-warmwhite border border-blush shadow-xs cursor-pointer"
+                >
+                  <img src={lp.url} alt={lp.caption} className="w-8 h-8 rounded-xs object-cover" />
+                  <span className="font-hand text-base text-warmbrown">{lp.caption}</span>
+                </div>
+              ))}
+            </div>
+
+            <div className="flex items-center gap-2.5">
+              <button
+                type="button"
+                onClick={goPrev}
+                disabled={spreadIndex === 0 || !!turnSession}
+                className="tactile-btn px-4 py-2 rounded-full bg-warmwhite border border-blush text-xs font-bold text-warmbrown disabled:opacity-40 cursor-pointer"
+              >
+                ← Prev Page
+              </button>
+              <button
+                type="button"
+                onClick={goNext}
+                disabled={!!turnSession}
+                className="tactile-btn px-5 py-2 rounded-full bg-rosepink text-white text-xs font-bold shadow-sm disabled:opacity-50 cursor-pointer"
+              >
+                {spreadIndex === totalSpreads - 1 ? "Open Finale ♡" : "Next Page →"}
+              </button>
+            </div>
+          </footer>
+
+          <PolaroidLightboxModal photo={selectedPhoto} onClose={() => setSelectedPhoto(null)} />
+        </section>
+      );
+    }
+
+    /* ============================================================================
+       8. SCENE 03 — FINAL NEW YEAR CELEBRATION
+       ============================================================================ */
+
+    function FinalCelebrationScene({ data, onReplay, onOpenCustomizer }) {
+      const [envelopeOpened, setEnvelopeOpened] = useState(false);
+      const [keptForever, setKeptForever] = useState(false);
+
+      const confettiPieces = useMemo(() => {
+        const colors = ["#F6C6D6", "#DCCBF6", "#F4B9A8", "#A8CFAF", "#D96B94"];
+        return Array.from({ length: 28 }).map((_, i) => ({
+          id: i,
+          left: `${(i * 3.6 + 2) % 98}%`,
+          delay: `${(i * 0.18) % 3}s`,
+          duration: `${3.2 + (i % 3)}s`,
+          color: colors[i % colors.length]
+        }));
+      }, []);
+
+      return (
+        <section className="relative min-h-screen w-full flex flex-col items-center justify-center px-4 py-12 overflow-hidden">
+          {/* Gentle Confetti */}
+          <div className="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+            {confettiPieces.map((c) => (
+              <span
+                key={c.id}
+                style={{
+                  left: c.left,
+                  backgroundColor: c.color,
+                  animation: `confettiFall ${c.duration} linear ${c.delay} infinite`
+                }}
+                className="absolute top-0 w-2.5 h-2.5 rounded-xs"
+              />
+            ))}
+          </div>
+
+          <BotanicalBranch className="w-20 sm:w-28 absolute top-12 left-3 anim-sway" />
+          <BotanicalBranch className="w-20 sm:w-28 absolute bottom-10 right-3 anim-sway scale-x-[-1]" />
+
+          <div className="relative z-10 max-w-xl w-full bg-warmwhite rounded-3xl border-2 border-blush shadow-2xl p-6 sm:p-9 text-center">
+            <SatinRibbonBow className="w-20 mx-auto -mt-12 mb-2" />
+
+            <span className="inline-block px-3.5 py-1 rounded-full bg-blush text-xs font-bold text-warmbrown mb-3">
+              {data.year} • New Chapter Begins ♡
+            </span>
+
+            <h1 className="font-serif text-2xl sm:text-4xl font-bold text-warmbrown leading-tight">
+              {data.finale.headline}
+            </h1>
+
+            <p className="font-hand text-2xl sm:text-[26px] text-warmbrown leading-[1.35] whitespace-pre-line my-4">
+              {data.finale.subtext}
+            </p>
+
+            {/* Final Envelope Toggle */}
+            {!envelopeOpened ? (
+              <button
+                type="button"
+                onClick={() => setEnvelopeOpened(true)}
+                className="tactile-btn mt-2 px-5 py-2.5 rounded-full bg-lavender text-warmbrown text-xs font-bold border border-warmbrown/15 cursor-pointer"
+              >
+                Open Final Keepsake Note 💌
+              </button>
+            ) : (
+              <div className="mt-3 p-4 rounded-2xl lined-paper border border-blush text-center">
+                <p className="font-hand text-xl sm:text-2xl text-warmbrown">
+                  “Here's to every little moment waiting for {data.receiverName} in {Number(data.year || 2026) + 1}!”
+                </p>
+                <p className="text-xs font-bold text-rosepink mt-1">— {data.senderName} ♡</p>
+              </div>
+            )}
+
+            {keptForever && (
+              <div className="mt-4 p-3 rounded-xl bg-sage/45 border border-sage text-xs font-bold text-warmbrown">
+                ✓ Saved to your browser & ready to share anytime!
+              </div>
+            )}
+
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={() => setKeptForever(true)}
+                className="tactile-btn px-6 py-3 rounded-full bg-rosepink text-white text-xs sm:text-sm font-bold shadow-md cursor-pointer"
+              >
+                KEEP THIS MEMORY FOREVER ♡
+              </button>
+              <button
+                type="button"
+                onClick={onReplay}
+                className="tactile-btn px-4 py-3 rounded-full bg-cream border border-blush text-warmbrown text-xs sm:text-sm font-semibold cursor-pointer"
+              >
+                Replay Scrapbook ↻
+              </button>
+              <button
+                type="button"
+                onClick={onOpenCustomizer}
+                className="tactile-btn px-4 py-3 rounded-full bg-warmwhite border border-lavender text-warmbrown text-xs sm:text-sm font-semibold cursor-pointer"
+              >
+                Customize ✎
+              </button>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    /* ============================================================================
+       9. ZERO-LOGIN PERSONALIZATION STUDIO (PHOTOS, LETTER, PRESETS, #GIFT= LINK)
+       ============================================================================ */
+
+    function compressImageFile(file, maxSize = 640, quality = 0.72) {
+      return new Promise((resolve) => {
+        if (!file || !file.type.startsWith("image/")) {
+          resolve(null);
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement("canvas");
+            let w = img.width;
+            let h = img.height;
+            if (w > h && w > maxSize) {
+              h = Math.round((h * maxSize) / w);
+              w = maxSize;
+            } else if (h >= w && h > maxSize) {
+              w = Math.round((w * maxSize) / h);
+              h = maxSize;
+            }
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, w, h);
+            resolve(canvas.toDataURL("image/jpeg", quality));
+          };
+          img.onerror = () => resolve(null);
+          img.src = ev.target.result;
+        };
+        reader.onerror = () => resolve(null);
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function ExperienceCustomizerModal({ isOpen, onClose, data, onSave, onResetDemo }) {
+      const [draft, setDraft] = useState(data);
+      const [shareUrl, setShareUrl] = useState("");
+      const [copied, setCopied] = useState(false);
+      const [statusMsg, setStatusMsg] = useState("");
+
+      useEffect(() => {
+        if (isOpen) {
+          setDraft(data);
+          setShareUrl("");
+          setCopied(false);
+          setStatusMsg("");
+        }
+      }, [isOpen, data]);
+
+      if (!isOpen) return null;
+
+      const applyPreset = (presetKey) => {
+        const preset = RELATIONSHIP_PRESETS[presetKey] || RELATIONSHIP_PRESETS.custom;
+        setDraft((prev) => ({
+          ...prev,
+          relationship: presetKey,
+          receiverName: preset.receiverName,
+          senderName: preset.senderName,
+          introCopy: preset.introCopy,
+          chapter7: {
+            ...prev.chapter7,
+            letterBody: preset.letterBody
+          },
+          finale: {
+            headline: preset.finalHeadline,
+            subtext: preset.finalSubtext
+          }
+        }));
+        setStatusMsg(`Applied ${preset.label} template.`);
+      };
+
+      const handlePhotoUpload = async (e, slot = "ch2-0") => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const dataUrl = await compressImageFile(file);
+        if (!dataUrl) {
+          setStatusMsg("Could not read image. Please try another file.");
+          return;
+        }
+        setDraft((prev) => {
+          const next = JSON.parse(JSON.stringify(prev));
+          if (slot === "ch1-0" && next.chapter1.photos[0]) {
+            next.chapter1.photos[0].url = dataUrl;
+            next.chapter1.photos[0].caption = file.name.replace(/\.[^/.]+$/, "");
+          } else if (slot === "ch2-0" && next.chapter2.photos[0]) {
+            next.chapter2.photos[0].url = dataUrl;
+            next.chapter2.photos[0].caption = file.name.replace(/\.[^/.]+$/, "");
+          } else if (slot === "ch2-1" && next.chapter2.photos[1]) {
+            next.chapter2.photos[1].url = dataUrl;
+            next.chapter2.photos[1].caption = file.name.replace(/\.[^/.]+$/, "");
+          }
+          return next;
+        });
+        setStatusMsg("Photo added and compressed smoothly ♡");
+      };
+
+      const handleAudioUpload = (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const objectUrl = URL.createObjectURL(file);
+        setDraft((prev) => ({
+          ...prev,
+          deskItems: {
+            ...prev.deskItems,
+            musicTitle: file.name.replace(/\.[^/.]+$/, ""),
+            musicCustomUrl: objectUrl
+          }
+        }));
+        setStatusMsg(`Loaded audio: ${file.name}`);
+      };
+
+      const generateShareLink = () => {
+        try {
+          // Strip temporary blob URLs before encoding into hash URL
+          const portable = JSON.parse(JSON.stringify(draft));
+          if (portable.deskItems && portable.deskItems.musicCustomUrl && portable.deskItems.musicCustomUrl.startsWith("blob:")) {
+            portable.deskItems.musicCustomUrl = "";
+          }
+          const jsonStr = JSON.stringify(portable);
+          const bytes = new TextEncoder().encode(jsonStr);
+          let binary = "";
+          for (let i = 0; i < bytes.length; i++) {
+            binary += String.fromCharCode(bytes[i]);
+          }
+          const encoded = btoa(binary);
+          const base = `${window.location.origin}${window.location.pathname}`;
+          const link = `${base}#gift=${encodeURIComponent(encoded)}`;
+          setShareUrl(link);
+          onSave(draft);
+          setStatusMsg("Shareable link generated! No login required.");
+        } catch (err) {
+          setStatusMsg("Tip: Large uploaded photos may make links long; try fewer photos if needed.");
+        }
+      };
+
+      const copyLink = () => {
+        if (!shareUrl) return;
+        const ta = document.createElement("textarea");
+        ta.value = shareUrl;
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          setCopied(true);
+        } catch (e) {
+          setCopied(false);
+        }
+        document.body.removeChild(ta);
+      };
+
+      return (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-black/45" onClick={onClose}>
+          <div
+            className="relative max-w-2xl w-full max-h-[90vh] overflow-y-auto bg-warmwhite rounded-2xl border-2 border-blush p-5 sm:p-7 shadow-2xl text-warmbrown"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between pb-3 border-b border-blush">
+              <div>
+                <h2 className="font-serif text-2xl font-bold">Personalize Year Replay ♡</h2>
+                <p className="text-xs text-warmbrown/75">Zero login required • Instant shareable link</p>
+              </div>
+              <button
+                type="button"
+                onClick={onClose}
+                className="tactile-btn px-3 py-1 rounded-full bg-cream border border-blush text-sm font-bold cursor-pointer"
+              >
+                × Close
+              </button>
+            </div>
+
+            {statusMsg && (
+              <div className="mt-3 px-3.5 py-2 rounded-xl bg-blush/50 text-xs font-bold text-warmbrown">
+                {statusMsg}
+              </div>
+            )}
+
+            {/* Relationship Presets */}
+            <div className="mt-4">
+              <label className="block text-xs font-bold uppercase tracking-wider mb-1.5">Relationship Preset</label>
+              <div className="flex flex-wrap gap-2">
+                {Object.entries(RELATIONSHIP_PRESETS).map(([key, preset]) => (
+                  <button
+                    key={key}
+                    type="button"
+                    onClick={() => applyPreset(key)}
+                    className={`tactile-btn px-3 py-1.5 rounded-full text-xs font-semibold border cursor-pointer ${
+                      draft.relationship === key ? "bg-rosepink text-white border-rosepink" : "bg-cream border-blush text-warmbrown"
+                    }`}
+                  >
+                    {preset.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Theme Palette */}
+            <div className="mt-4">
+              <label className="block text-xs font-bold uppercase tracking-wider mb-1.5">Stationery Theme</label>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { id: "blush", name: "Blush & Cream" },
+                  { id: "lavender", name: "Dreamy Lavender" },
+                  { id: "sage", name: "Botanical Sage" },
+                  { id: "rosewater", name: "Rosewater" },
+                  { id: "honey", name: "Warm Honey" },
+                  { id: "velvet", name: "Lovey Velvet" }
+                ].map((t) => (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => setDraft({ ...draft, theme: t.id })}
+                    className={`tactile-btn px-3 py-1.5 rounded-full text-xs font-semibold border cursor-pointer ${
+                      draft.theme === t.id ? "bg-warmbrown text-warmwhite border-warmbrown" : "bg-cream border-blush text-warmbrown"
+                    }`}
+                  >
+                    {t.name}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Names & Year */}
+            <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label className="block text-xs font-bold mb-1">Receiver Name</label>
+                <input
+                  type="text"
+                  value={draft.receiverName}
+                  onChange={(e) => setDraft({ ...draft, receiverName: e.target.value })}
+                  className="w-full px-3 py-2 rounded-xl bg-cream border border-blush text-sm text-warmbrown"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold mb-1">Your Name (Sender)</label>
+                <input
+                  type="text"
+                  value={draft.senderName}
+                  onChange={(e) => setDraft({ ...draft, senderName: e.target.value })}
+                  className="w-full px-3 py-2 rounded-xl bg-cream border border-blush text-sm text-warmbrown"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-bold mb-1">Year</label>
+                <input
+                  type="text"
+                  value={draft.year}
+                  onChange={(e) => setDraft({ ...draft, year: e.target.value })}
+                  className="w-full px-3 py-2 rounded-xl bg-cream border border-blush text-sm text-warmbrown"
+                />
+              </div>
+            </div>
+
+            {/* Photo Uploads */}
+            <div className="mt-4 p-3.5 rounded-2xl bg-cream border border-blush">
+              <div className="text-xs font-bold uppercase tracking-wider mb-2">Add Your Photos (Auto-Compressed)</div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                <div>
+                  <span className="block font-semibold mb-1">Chapter 01 Photo</span>
+                  <input type="file" accept="image/*" onChange={(e) => handlePhotoUpload(e, "ch1-0")} className="w-full text-[11px]" />
+                </div>
+                <div>
+                  <span className="block font-semibold mb-1">Chapter 02 Photo #1</span>
+                  <input type="file" accept="image/*" onChange={(e) => handlePhotoUpload(e, "ch2-0")} className="w-full text-[11px]" />
+                </div>
+                <div>
+                  <span className="block font-semibold mb-1">Chapter 02 Photo #2</span>
+                  <input type="file" accept="image/*" onChange={(e) => handlePhotoUpload(e, "ch2-1")} className="w-full text-[11px]" />
+                </div>
+              </div>
+            </div>
+
+            {/* Custom New Year Letter */}
+            <div className="mt-4">
+              <label className="block text-xs font-bold mb-1">New Year Letter (Chapter 07)</label>
+              <textarea
+                rows={5}
+                value={draft.chapter7.letterBody}
+                onChange={(e) =>
+                  setDraft({
+                    ...draft,
+                    chapter7: { ...draft.chapter7, letterBody: e.target.value }
+                  })
+                }
+                className="w-full p-3 rounded-xl bg-cream border border-blush font-hand text-xl text-warmbrown"
+              />
+            </div>
+
+            {/* Optional Custom MP3 */}
+            <div className="mt-4">
+              <label className="block text-xs font-bold mb-1">Optional Background MP3</label>
+              <input type="file" accept="audio/*" onChange={handleAudioUpload} className="text-xs" />
+            </div>
+
+            {/* Shareable Link Output */}
+            {shareUrl && (
+              <div className="mt-4 p-3 rounded-xl bg-lavender/45 border border-lavender space-y-2">
+                <div className="text-xs font-bold">Your Shareable Gift Link:</div>
+                <input
+                  type="text"
+                  readOnly
+                  value={shareUrl}
+                  className="w-full px-2.5 py-1.5 rounded-lg bg-warmwhite border border-blush text-xs text-warmbrown"
+                />
+                <button
+                  type="button"
+                  onClick={copyLink}
+                  className="tactile-btn px-4 py-1.5 rounded-full bg-warmbrown text-warmwhite text-xs font-bold cursor-pointer"
+                >
+                  {copied ? "Copied Link ✓" : "Copy Share Link"}
+                </button>
+              </div>
+            )}
+
+            {/* Action Buttons */}
+            <div className="mt-6 pt-4 border-t border-blush flex flex-wrap items-center justify-between gap-2">
+              <button
+                type="button"
+                onClick={onResetDemo}
+                className="tactile-btn px-3.5 py-2 rounded-full bg-cream border border-blush text-xs font-semibold text-warmbrown cursor-pointer"
+              >
+                Reset Demo
+              </button>
+
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={generateShareLink}
+                  className="tactile-btn px-4 py-2 rounded-full bg-lavender text-warmbrown text-xs font-bold cursor-pointer"
+                >
+                  Generate Share Link 🔗
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    onSave(draft);
+                    onClose();
+                  }}
+                  className="tactile-btn px-5 py-2 rounded-full bg-rosepink text-white text-xs font-bold cursor-pointer"
+                >
+                  Save & Preview ♡
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    /* ============================================================================
+       10. MAIN APPLICATION SHELL
+       ============================================================================ */
+
+    function decodeGiftFromHash() {
+      try {
+        const hash = window.location.hash || "";
+        const match = hash.match(/#gift=([^&]+)/);
+        if (!match || !match[1]) return null;
+        const b64 = decodeURIComponent(match[1]);
+        const binary = atob(b64);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) {
+          bytes[i] = binary.charCodeAt(i);
+        }
+        const jsonStr = new TextDecoder().decode(bytes);
+        const parsed = JSON.parse(jsonStr);
+        if (parsed && typeof parsed === "object" && parsed.chapter1 && parsed.chapter7) {
+          return { ...DEFAULT_EXPERIENCE, ...parsed };
+        }
+      } catch (e) {
+        return null;
+      }
+      return null;
+    }
+
+    function App() {
+      const [experienceData, setExperienceData] = useState(() => {
+        const fromHash = decodeGiftFromHash();
+        if (fromHash) return fromHash;
+        try {
+          const saved = localStorage.getItem("greyfx_year_replay_v1");
+          if (saved) {
+            return { ...DEFAULT_EXPERIENCE, ...JSON.parse(saved) };
+          }
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+        return DEFAULT_EXPERIENCE;
+      });
+
+      // Start directly in Scene 01 (Intro) or Scene 02 (Desk)
+      const [scene, setScene] = useState("intro"); // "intro" | "desk" | "finale"
+      const [candlelit, setCandlelit] = useState(false);
+      const [customizerOpen, setCustomizerOpen] = useState(false);
+
+      // Apply theme attribute to document root
+      useEffect(() => {
+        document.documentElement.setAttribute("data-theme", experienceData.theme || "blush");
+      }, [experienceData.theme]);
+
+      // Toggle warm candlelit desk background for finale
+      useEffect(() => {
+        const body = document.body;
+        if (scene === "finale" || candlelit) {
+          body.classList.add("candlelit");
+        } else {
+          body.classList.remove("candlelit");
+        }
+      }, [scene, candlelit]);
+
+      const handleSaveExperience = useCallback((nextData) => {
+        setExperienceData(nextData);
+        try {
+          localStorage.setItem("greyfx_year_replay_v1", JSON.stringify(nextData));
+        } catch (e) {
+          // Ignore storage quota errors
+        }
+      }, []);
+
+      const handleResetDemo = useCallback(() => {
+        setExperienceData(DEFAULT_EXPERIENCE);
+        try {
+          localStorage.removeItem("greyfx_year_replay_v1");
+        } catch (e) {}
+        if (window.location.hash && window.location.hash.startsWith("#gift=")) {
+          window.history.replaceState(null, "", window.location.pathname);
+        }
+      }, []);
+
+      return (
+        <ErrorBoundary onReset={handleResetDemo}>
+          <main className="min-h-screen w-full relative">
+            {scene === "intro" && (
+              <IntroScene
+                data={experienceData}
+                onOpenSurprise={() => setScene("desk")}
+                onOpenCustomizer={() => setCustomizerOpen(true)}
+              />
+            )}
+
+            {scene === "desk" && (
+              <ScrapbookDeskScene
+                data={experienceData}
+                onTriggerFinale={() => {
+                  setCandlelit(true);
+                  setScene("finale");
+                }}
+                onOpenCustomizer={() => setCustomizerOpen(true)}
+              />
+            )}
+
+            {scene === "finale" && (
+              <FinalCelebrationScene
+                data={experienceData}
+                onReplay={() => {
+                  setCandlelit(false);
+                  setScene("desk");
+                }}
+                onOpenCustomizer={() => setCustomizerOpen(true)}
+              />
+            )}
+
+            <ExperienceCustomizerModal
+              isOpen={customizerOpen}
+              onClose={() => setCustomizerOpen(false)}
+              data={experienceData}
+              onSave={handleSaveExperience}
+              onResetDemo={handleResetDemo}
+            />
+          </main>
+        </ErrorBoundary>
+      );
+    }
+
+    // Mount React app and hide fallback safely
+    function mountApp() {
+      const fallbackEl = document.getElementById("boot-fallback");
+      const rootEl = document.getElementById("root");
+      try {
+        if (window.ReactDOM && rootEl) {
+          const root = ReactDOM.createRoot(rootEl);
+          root.render(<App />);
+          if (fallbackEl) fallbackEl.style.display = "none";
+        }
+      } catch (err) {
+        const statusEl = document.getElementById("boot-status");
+        if (statusEl) {
+          statusEl.textContent = "Showing safe mode: " + (err && err.message ? err.message : "Ready");
+        }
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", mountApp);
+    } else {
+      mountApp();
+    }
+  </script>
+</body>
+</html>
